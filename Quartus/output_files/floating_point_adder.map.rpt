@@ -1,5 +1,5 @@
 Analysis & Synthesis report for floating_point_adder
-Mon Nov 30 09:59:27 2026
+Mon Nov 30 10:30:15 2026
 Quartus Prime Version 25.1std.0 Build 1129 10/21/2025 SC Lite Edition
 
 
@@ -71,7 +71,7 @@ on the Quartus Prime software download page.
 +--------------------------------------------------------------------------------------+
 ; Analysis & Synthesis Summary                                                         ;
 +------------------------------------+-------------------------------------------------+
-; Analysis & Synthesis Status        ; Successful - Mon Nov 30 09:59:27 2026           ;
+; Analysis & Synthesis Status        ; Successful - Mon Nov 30 10:30:15 2026           ;
 ; Quartus Prime Version              ; 25.1std.0 Build 1129 10/21/2025 SC Lite Edition ;
 ; Revision Name                      ; floating_point_adder                            ;
 ; Top-level Entity Name              ; floating_point_adder                            ;
@@ -80,7 +80,7 @@ on the Quartus Prime software download page.
 ;     Total combinational functions  ; 105                                             ;
 ;     Dedicated logic registers      ; 0                                               ;
 ; Total registers                    ; 0                                               ;
-; Total pins                         ; 47                                              ;
+; Total pins                         ; 48                                              ;
 ; Total virtual pins                 ; 0                                               ;
 ; Total memory bits                  ; 0                                               ;
 ; Embedded Multiplier 9-bit elements ; 0                                               ;
@@ -222,8 +222,8 @@ on the Quartus Prime software download page.
 ;                                             ;                                                                                                                         ;
 ; Total combinational functions               ; 105                                                                                                                     ;
 ; Logic element usage by number of LUT inputs ;                                                                                                                         ;
-;     -- 4 input functions                    ; 55                                                                                                                      ;
-;     -- 3 input functions                    ; 48                                                                                                                      ;
+;     -- 4 input functions                    ; 57                                                                                                                      ;
+;     -- 3 input functions                    ; 46                                                                                                                      ;
 ;     -- <=2 input functions                  ; 2                                                                                                                       ;
 ;                                             ;                                                                                                                         ;
 ; Logic elements by mode                      ;                                                                                                                         ;
@@ -234,14 +234,14 @@ on the Quartus Prime software download page.
 ;     -- Dedicated logic registers            ; 0                                                                                                                       ;
 ;     -- I/O registers                        ; 0                                                                                                                       ;
 ;                                             ;                                                                                                                         ;
-; I/O pins                                    ; 47                                                                                                                      ;
+; I/O pins                                    ; 48                                                                                                                      ;
 ;                                             ;                                                                                                                         ;
 ; Embedded Multiplier 9-bit elements          ; 0                                                                                                                       ;
 ;                                             ;                                                                                                                         ;
 ; Maximum fan-out node                        ; modular_exponent_subtractor:modular_exponent_subtractor_inst|RCA:RCA_inst|fullAdder:FullAdder[4].fullAdder_inst|couti~0 ;
-; Maximum fan-out                             ; 28                                                                                                                      ;
-; Total fan-out                               ; 430                                                                                                                     ;
-; Average fan-out                             ; 2.16                                                                                                                    ;
+; Maximum fan-out                             ; 26                                                                                                                      ;
+; Total fan-out                               ; 433                                                                                                                     ;
+; Average fan-out                             ; 2.15                                                                                                                    ;
 +---------------------------------------------+-------------------------------------------------------------------------------------------------------------------------+
 
 
@@ -250,7 +250,7 @@ on the Quartus Prime software download page.
 +-------------------------------------------------------------------+---------------------+---------------------------+-------------+------------+--------------+---------+-----------+------+--------------+------------+---------------------------------------------------------------------------------------------------------------------------------------+-----------------------------+--------------+
 ; Compilation Hierarchy Node                                        ; Combinational ALUTs ; Dedicated Logic Registers ; Memory Bits ; UFM Blocks ; DSP Elements ; DSP 9x9 ; DSP 18x18 ; Pins ; Virtual Pins ; ADC blocks ; Full Hierarchy Name                                                                                                                   ; Entity Name                 ; Library Name ;
 +-------------------------------------------------------------------+---------------------+---------------------------+-------------+------------+--------------+---------+-----------+------+--------------+------------+---------------------------------------------------------------------------------------------------------------------------------------+-----------------------------+--------------+
-; |floating_point_adder                                             ; 105 (0)             ; 0 (0)                     ; 0           ; 0          ; 0            ; 0       ; 0         ; 47   ; 0            ; 0          ; |floating_point_adder                                                                                                                 ; floating_point_adder        ; work         ;
+; |floating_point_adder                                             ; 105 (0)             ; 0 (0)                     ; 0           ; 0          ; 0            ; 0       ; 0         ; 48   ; 0            ; 0          ; |floating_point_adder                                                                                                                 ; floating_point_adder        ; work         ;
 ;    |RCA:RCA_inst|                                                 ; 20 (0)              ; 0 (0)                     ; 0           ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 0          ; |floating_point_adder|RCA:RCA_inst                                                                                                    ; RCA                         ; work         ;
 ;       |fullAdder:FullAdder[10].fullAdder_inst|                    ; 1 (1)               ; 0 (0)                     ; 0           ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 0          ; |floating_point_adder|RCA:RCA_inst|fullAdder:FullAdder[10].fullAdder_inst                                                             ; fullAdder                   ; work         ;
 ;       |fullAdder:FullAdder[1].fullAdder_inst|                     ; 2 (2)               ; 0 (0)                     ; 0           ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 0          ; |floating_point_adder|RCA:RCA_inst|fullAdder:FullAdder[1].fullAdder_inst                                                              ; fullAdder                   ; work         ;
@@ -325,8 +325,8 @@ Note: For table entries with two numbers listed, the numbers in parentheses indi
 +--------------------+-----------+---------------+----------------------+------------------------+------------+---------------------------------------------------------------------------------------------------------+
 ; Multiplexer Inputs ; Bus Width ; Baseline Area ; Area if Restructured ; Saving if Restructured ; Registered ; Example Multiplexer Output                                                                              ;
 +--------------------+-----------+---------------+----------------------+------------------------+------------+---------------------------------------------------------------------------------------------------------+
-; 3:1                ; 4 bits    ; 8 LEs         ; 8 LEs                ; 0 LEs                  ; No         ; |floating_point_adder|barrel_right_shifter:mantissa_right_shifter|barrel_shifter_mux:shift8[7].mux3|out ;
-; 4:1                ; 2 bits    ; 4 LEs         ; 4 LEs                ; 0 LEs                  ; No         ; |floating_point_adder|barrel_right_shifter:mantissa_right_shifter|barrel_shifter_mux:shift4[3].mux2|out ;
+; 3:1                ; 4 bits    ; 8 LEs         ; 8 LEs                ; 0 LEs                  ; No         ; |floating_point_adder|barrel_right_shifter:mantissa_right_shifter|barrel_shifter_mux:shift8[6].mux3|out ;
+; 4:1                ; 2 bits    ; 4 LEs         ; 4 LEs                ; 0 LEs                  ; No         ; |floating_point_adder|barrel_right_shifter:mantissa_right_shifter|barrel_shifter_mux:shift4[2].mux2|out ;
 +--------------------+-----------+---------------+----------------------+------------------------+------------+---------------------------------------------------------------------------------------------------------+
 
 
@@ -586,15 +586,16 @@ Note: In order to hide this table in the UI and the text report file, please set
 +-----------------------+-----------------------------+
 ; Type                  ; Count                       ;
 +-----------------------+-----------------------------+
-; boundary_port         ; 47                          ;
-; cycloneiii_lcell_comb ; 105                         ;
-;     normal            ; 105                         ;
+; boundary_port         ; 48                          ;
+; cycloneiii_lcell_comb ; 106                         ;
+;     normal            ; 106                         ;
+;         0 data inputs ; 1                           ;
 ;         2 data inputs ; 2                           ;
-;         3 data inputs ; 48                          ;
-;         4 data inputs ; 55                          ;
+;         3 data inputs ; 46                          ;
+;         4 data inputs ; 57                          ;
 ;                       ;                             ;
 ; Max LUT depth         ; 18.00                       ;
-; Average LUT depth     ; 14.93                       ;
+; Average LUT depth     ; 14.82                       ;
 +-----------------------+-----------------------------+
 
 
@@ -613,7 +614,7 @@ Note: In order to hide this table in the UI and the text report file, please set
 Info: *******************************************************************
 Info: Running Quartus Prime Analysis & Synthesis
     Info: Version 25.1std.0 Build 1129 10/21/2025 SC Lite Edition
-    Info: Processing started: Mon Nov 30 09:59:17 2026
+    Info: Processing started: Mon Nov 30 10:30:06 2026
 Info: Command: quartus_map --read_settings_files=on --write_settings_files=off floating_point_adder -c floating_point_adder
 Warning (18236): Number of processors has not been specified which may cause overloading on shared machines.  Set the global assignment NUM_PARALLEL_PROCESSORS in your QSF to an appropriate value for best performance.
 Info (20030): Parallel compilation is enabled and will use 8 of the 8 processors detected
@@ -642,39 +643,41 @@ Info (12021): Found 1 design units, including 1 entities, in source file /users/
 Info (12021): Found 1 design units, including 1 entities, in source file /users/fredy/documents/cse3341/cse-3341-fall-2026-term-project-floating-point-adder-fpcrz10/src/barrel_right_shifter.sv
     Info (12023): Found entity 1: barrel_right_shifter File: C:/Users/Fredy/Documents/CSE3341/cse-3341-fall-2026-term-project-floating-point-adder-fpcrz10/src/barrel_right_shifter.sv Line: 1
 Info (12021): Found 1 design units, including 1 entities, in source file floating_point_adder.sv
-    Info (12023): Found entity 1: floating_point_adder File: C:/Users/Fredy/Documents/CSE3341/cse-3341-fall-2026-term-project-floating-point-adder-fpcrz10/Quartus/floating_point_adder.sv Line: 2
+    Info (12023): Found entity 1: floating_point_adder File: C:/Users/Fredy/Documents/CSE3341/cse-3341-fall-2026-term-project-floating-point-adder-fpcrz10/Quartus/floating_point_adder.sv Line: 1
 Info (12021): Found 1 design units, including 1 entities, in source file two_to_one_mux.sv
     Info (12023): Found entity 1: two_to_one_mux File: C:/Users/Fredy/Documents/CSE3341/cse-3341-fall-2026-term-project-floating-point-adder-fpcrz10/Quartus/two_to_one_mux.sv Line: 1
 Info (12127): Elaborating entity "floating_point_adder" for the top level hierarchy
-Info (12128): Elaborating entity "modular_exponent_subtractor" for hierarchy "modular_exponent_subtractor:modular_exponent_subtractor_inst" File: C:/Users/Fredy/Documents/CSE3341/cse-3341-fall-2026-term-project-floating-point-adder-fpcrz10/Quartus/floating_point_adder.sv Line: 20
+Info (12128): Elaborating entity "modular_exponent_subtractor" for hierarchy "modular_exponent_subtractor:modular_exponent_subtractor_inst" File: C:/Users/Fredy/Documents/CSE3341/cse-3341-fall-2026-term-project-floating-point-adder-fpcrz10/Quartus/floating_point_adder.sv Line: 21
 Info (12128): Elaborating entity "RCA" for hierarchy "modular_exponent_subtractor:modular_exponent_subtractor_inst|RCA:RCA_inst" File: C:/Users/Fredy/Documents/CSE3341/cse-3341-fall-2026-term-project-floating-point-adder-fpcrz10/src/modular_exponent_subtractor.sv Line: 17
 Info (12128): Elaborating entity "fullAdder" for hierarchy "modular_exponent_subtractor:modular_exponent_subtractor_inst|RCA:RCA_inst|fullAdder:FullAdder[0].fullAdder_inst" File: C:/Users/Fredy/Documents/CSE3341/cse-3341-fall-2026-term-project-floating-point-adder-fpcrz10/src/RCA.sv Line: 24
 Info (12128): Elaborating entity "twoSIGN" for hierarchy "modular_exponent_subtractor:modular_exponent_subtractor_inst|twoSIGN:twoSIGN_inst" File: C:/Users/Fredy/Documents/CSE3341/cse-3341-fall-2026-term-project-floating-point-adder-fpcrz10/src/modular_exponent_subtractor.sv Line: 23
 Info (12128): Elaborating entity "halfADDER" for hierarchy "modular_exponent_subtractor:modular_exponent_subtractor_inst|twoSIGN:twoSIGN_inst|halfADDER:twosFor[0].halfADDER_inst1" File: C:/Users/Fredy/Documents/CSE3341/cse-3341-fall-2026-term-project-floating-point-adder-fpcrz10/src/twoSIGN.sv Line: 19
 Info (12128): Elaborating entity "two_to_one_mux" for hierarchy "modular_exponent_subtractor:modular_exponent_subtractor_inst|two_to_one_mux:two_to_one_mux_inst" File: C:/Users/Fredy/Documents/CSE3341/cse-3341-fall-2026-term-project-floating-point-adder-fpcrz10/src/modular_exponent_subtractor.sv Line: 31
-Info (12128): Elaborating entity "mantissa_shifter_mux" for hierarchy "mantissa_shifter_mux:mantissa_shifter_mux_inst" File: C:/Users/Fredy/Documents/CSE3341/cse-3341-fall-2026-term-project-floating-point-adder-fpcrz10/Quartus/floating_point_adder.sv Line: 28
-Info (12128): Elaborating entity "barrel_right_shifter" for hierarchy "barrel_right_shifter:mantissa_right_shifter" File: C:/Users/Fredy/Documents/CSE3341/cse-3341-fall-2026-term-project-floating-point-adder-fpcrz10/Quartus/floating_point_adder.sv Line: 43
+Info (12128): Elaborating entity "mantissa_shifter_mux" for hierarchy "mantissa_shifter_mux:mantissa_shifter_mux_inst" File: C:/Users/Fredy/Documents/CSE3341/cse-3341-fall-2026-term-project-floating-point-adder-fpcrz10/Quartus/floating_point_adder.sv Line: 29
+Info (12128): Elaborating entity "barrel_right_shifter" for hierarchy "barrel_right_shifter:mantissa_right_shifter" File: C:/Users/Fredy/Documents/CSE3341/cse-3341-fall-2026-term-project-floating-point-adder-fpcrz10/Quartus/floating_point_adder.sv Line: 44
 Info (12128): Elaborating entity "barrel_shifter_mux" for hierarchy "barrel_right_shifter:mantissa_right_shifter|barrel_shifter_mux:shift8[0].mux3" File: C:/Users/Fredy/Documents/CSE3341/cse-3341-fall-2026-term-project-floating-point-adder-fpcrz10/src/barrel_right_shifter.sv Line: 19
-Info (12128): Elaborating entity "exponent_inc_mux" for hierarchy "exponent_inc_mux:exponent_inc_mux_inst" File: C:/Users/Fredy/Documents/CSE3341/cse-3341-fall-2026-term-project-floating-point-adder-fpcrz10/Quartus/floating_point_adder.sv Line: 51
-Info (12128): Elaborating entity "RCA" for hierarchy "RCA:RCA_inst" File: C:/Users/Fredy/Documents/CSE3341/cse-3341-fall-2026-term-project-floating-point-adder-fpcrz10/Quartus/floating_point_adder.sv Line: 60
-Info (12128): Elaborating entity "exponentIncrementor" for hierarchy "exponentIncrementor:exponentIncrementor_inst" File: C:/Users/Fredy/Documents/CSE3341/cse-3341-fall-2026-term-project-floating-point-adder-fpcrz10/Quartus/floating_point_adder.sv Line: 67
+Info (12128): Elaborating entity "exponent_inc_mux" for hierarchy "exponent_inc_mux:exponent_inc_mux_inst" File: C:/Users/Fredy/Documents/CSE3341/cse-3341-fall-2026-term-project-floating-point-adder-fpcrz10/Quartus/floating_point_adder.sv Line: 52
+Info (12128): Elaborating entity "RCA" for hierarchy "RCA:RCA_inst" File: C:/Users/Fredy/Documents/CSE3341/cse-3341-fall-2026-term-project-floating-point-adder-fpcrz10/Quartus/floating_point_adder.sv Line: 61
+Info (12128): Elaborating entity "exponentIncrementor" for hierarchy "exponentIncrementor:exponentIncrementor_inst" File: C:/Users/Fredy/Documents/CSE3341/cse-3341-fall-2026-term-project-floating-point-adder-fpcrz10/Quartus/floating_point_adder.sv Line: 68
 Warning (10230): Verilog HDL assignment warning at exponentIncrementor.sv(11): truncated value with size 32 to match size of target (5) File: C:/Users/Fredy/Documents/CSE3341/cse-3341-fall-2026-term-project-floating-point-adder-fpcrz10/src/exponentIncrementor.sv Line: 11
-Info (12128): Elaborating entity "mantissa_normalizer" for hierarchy "mantissa_normalizer:mantissa_normalizer_inst" File: C:/Users/Fredy/Documents/CSE3341/cse-3341-fall-2026-term-project-floating-point-adder-fpcrz10/Quartus/floating_point_adder.sv Line: 74
+Info (12128): Elaborating entity "mantissa_normalizer" for hierarchy "mantissa_normalizer:mantissa_normalizer_inst" File: C:/Users/Fredy/Documents/CSE3341/cse-3341-fall-2026-term-project-floating-point-adder-fpcrz10/Quartus/floating_point_adder.sv Line: 75
 Warning (12241): 3 hierarchies have connectivity warnings - see the Connectivity Checks report folder
+Warning (13024): Output pins are stuck at VCC or GND
+    Warning (13410): Pin "result[15]" is stuck at GND File: C:/Users/Fredy/Documents/CSE3341/cse-3341-fall-2026-term-project-floating-point-adder-fpcrz10/Quartus/floating_point_adder.sv Line: 6
 Info (286030): Timing-Driven Synthesis is running
 Info (16010): Generating hard_block partition "hard_block:auto_generated_inst"
     Info (16011): Adding 0 node(s), including 0 DDIO, 0 PLL, 0 transceiver and 0 LCELL
 Warning (21074): Design contains 2 input pin(s) that do not drive logic
-    Warning (15610): No output dependent on input pin "a[15]" File: C:/Users/Fredy/Documents/CSE3341/cse-3341-fall-2026-term-project-floating-point-adder-fpcrz10/Quartus/floating_point_adder.sv Line: 4
-    Warning (15610): No output dependent on input pin "b[15]" File: C:/Users/Fredy/Documents/CSE3341/cse-3341-fall-2026-term-project-floating-point-adder-fpcrz10/Quartus/floating_point_adder.sv Line: 4
-Info (21057): Implemented 152 device resources after synthesis - the final resource count might be different
+    Warning (15610): No output dependent on input pin "a[15]" File: C:/Users/Fredy/Documents/CSE3341/cse-3341-fall-2026-term-project-floating-point-adder-fpcrz10/Quartus/floating_point_adder.sv Line: 3
+    Warning (15610): No output dependent on input pin "b[15]" File: C:/Users/Fredy/Documents/CSE3341/cse-3341-fall-2026-term-project-floating-point-adder-fpcrz10/Quartus/floating_point_adder.sv Line: 3
+Info (21057): Implemented 153 device resources after synthesis - the final resource count might be different
     Info (21058): Implemented 32 input pins
-    Info (21059): Implemented 15 output pins
+    Info (21059): Implemented 16 output pins
     Info (21061): Implemented 105 logic cells
-Info: Quartus Prime Analysis & Synthesis was successful. 0 errors, 6 warnings
+Info: Quartus Prime Analysis & Synthesis was successful. 0 errors, 8 warnings
     Info: Peak virtual memory: 4800 megabytes
-    Info: Processing ended: Mon Nov 30 09:59:27 2026
-    Info: Elapsed time: 00:00:10
-    Info: Total CPU time (on all processors): 00:00:19
+    Info: Processing ended: Mon Nov 30 10:30:15 2026
+    Info: Elapsed time: 00:00:09
+    Info: Total CPU time (on all processors): 00:00:17
 
 

@@ -1,15 +1,16 @@
-//Top Level Module
 module floating_point_adder
 (
 	input logic [15:0] a,b,
-	output logic [4:0] exponent,
-	output logic [9:0] mantissa
+	output logic [15:0] result
+	
 );
 
 logic cout, RCA_cout;
 logic [4:0] ea_eb, exponent_inc_mux_out;
 logic [10:0] mantissa_shifter_mux_out, mantissa_right_shifter_out, mantissa_adder_out, RCA_output;
 
+logic [4:0] exponent;
+logic [9:0] mantissa;
 
 modular_exponent_subtractor modular_exponent_subtractor_inst
 (
@@ -72,5 +73,7 @@ mantissa_normalizer mantissa_normalizer_inst
 	.cin(RCA_cout) ,	// input  cin_sig
 	.out(mantissa) 	// output [9:0] out_sig
 );
+
+assign result = {1'b0, exponent, mantissa};
 
 endmodule

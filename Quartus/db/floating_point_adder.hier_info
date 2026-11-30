@@ -31,21 +31,22 @@ b[12] => b[12].IN2
 b[13] => b[13].IN2
 b[14] => b[14].IN2
 b[15] => ~NO_FANOUT~
-exponent[0] << exponentIncrementor:exponentIncrementor_inst.out
-exponent[1] << exponentIncrementor:exponentIncrementor_inst.out
-exponent[2] << exponentIncrementor:exponentIncrementor_inst.out
-exponent[3] << exponentIncrementor:exponentIncrementor_inst.out
-exponent[4] << exponentIncrementor:exponentIncrementor_inst.out
-mantissa[0] << mantissa_normalizer:mantissa_normalizer_inst.out
-mantissa[1] << mantissa_normalizer:mantissa_normalizer_inst.out
-mantissa[2] << mantissa_normalizer:mantissa_normalizer_inst.out
-mantissa[3] << mantissa_normalizer:mantissa_normalizer_inst.out
-mantissa[4] << mantissa_normalizer:mantissa_normalizer_inst.out
-mantissa[5] << mantissa_normalizer:mantissa_normalizer_inst.out
-mantissa[6] << mantissa_normalizer:mantissa_normalizer_inst.out
-mantissa[7] << mantissa_normalizer:mantissa_normalizer_inst.out
-mantissa[8] << mantissa_normalizer:mantissa_normalizer_inst.out
-mantissa[9] << mantissa_normalizer:mantissa_normalizer_inst.out
+result[0] <= mantissa_normalizer:mantissa_normalizer_inst.out
+result[1] <= mantissa_normalizer:mantissa_normalizer_inst.out
+result[2] <= mantissa_normalizer:mantissa_normalizer_inst.out
+result[3] <= mantissa_normalizer:mantissa_normalizer_inst.out
+result[4] <= mantissa_normalizer:mantissa_normalizer_inst.out
+result[5] <= mantissa_normalizer:mantissa_normalizer_inst.out
+result[6] <= mantissa_normalizer:mantissa_normalizer_inst.out
+result[7] <= mantissa_normalizer:mantissa_normalizer_inst.out
+result[8] <= mantissa_normalizer:mantissa_normalizer_inst.out
+result[9] <= mantissa_normalizer:mantissa_normalizer_inst.out
+result[10] <= exponentIncrementor:exponentIncrementor_inst.out
+result[11] <= exponentIncrementor:exponentIncrementor_inst.out
+result[12] <= exponentIncrementor:exponentIncrementor_inst.out
+result[13] <= exponentIncrementor:exponentIncrementor_inst.out
+result[14] <= exponentIncrementor:exponentIncrementor_inst.out
+result[15] <= <GND>
 
 
 |floating_point_adder|modular_exponent_subtractor:modular_exponent_subtractor_inst
