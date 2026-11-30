@@ -1,5 +1,5 @@
 Analysis & Synthesis report for floating_point_adder
-Mon Nov 30 00:43:24 2026
+Mon Nov 30 09:59:27 2026
 Quartus Prime Version 25.1std.0 Build 1129 10/21/2025 SC Lite Edition
 
 
@@ -71,7 +71,7 @@ on the Quartus Prime software download page.
 +--------------------------------------------------------------------------------------+
 ; Analysis & Synthesis Summary                                                         ;
 +------------------------------------+-------------------------------------------------+
-; Analysis & Synthesis Status        ; Successful - Mon Nov 30 00:43:24 2026           ;
+; Analysis & Synthesis Status        ; Successful - Mon Nov 30 09:59:27 2026           ;
 ; Quartus Prime Version              ; 25.1std.0 Build 1129 10/21/2025 SC Lite Edition ;
 ; Revision Name                      ; floating_point_adder                            ;
 ; Top-level Entity Name              ; floating_point_adder                            ;
@@ -192,25 +192,25 @@ on the Quartus Prime software download page.
 +----------------------------+-------------+
 
 
-+---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
-; Analysis & Synthesis Source Files Read                                                                                                                                                                                                                  ;
-+-------------------------------------------------+-----------------+------------------------------+--------------------------------------------------------------------------------------------------------------------------------------------+---------+
-; File Name with User-Entered Path                ; Used in Netlist ; File Type                    ; File Name with Absolute Path                                                                                                               ; Library ;
-+-------------------------------------------------+-----------------+------------------------------+--------------------------------------------------------------------------------------------------------------------------------------------+---------+
-; ../SystemVerilog/halfADDER.sv                   ; yes             ; User SystemVerilog HDL File  ; C:/Users/Fredy/Documents/CSE3341/cse-3341-fall-2026-term-project-floating-point-adder-fpcrz10/SystemVerilog/halfADDER.sv                   ;         ;
-; ../SystemVerilog/twoSIGN.sv                     ; yes             ; User SystemVerilog HDL File  ; C:/Users/Fredy/Documents/CSE3341/cse-3341-fall-2026-term-project-floating-point-adder-fpcrz10/SystemVerilog/twoSIGN.sv                     ;         ;
-; ../SystemVerilog/RCA.sv                         ; yes             ; User SystemVerilog HDL File  ; C:/Users/Fredy/Documents/CSE3341/cse-3341-fall-2026-term-project-floating-point-adder-fpcrz10/SystemVerilog/RCA.sv                         ;         ;
-; ../SystemVerilog/fullAdder.sv                   ; yes             ; User SystemVerilog HDL File  ; C:/Users/Fredy/Documents/CSE3341/cse-3341-fall-2026-term-project-floating-point-adder-fpcrz10/SystemVerilog/fullAdder.sv                   ;         ;
-; floating_point_adder.sv                         ; yes             ; User SystemVerilog HDL File  ; C:/Users/Fredy/Documents/CSE3341/cse-3341-fall-2026-term-project-floating-point-adder-fpcrz10/Quartus/floating_point_adder.sv              ;         ;
-; ../SystemVerilog/modular_exponent_subtractor.sv ; yes             ; User SystemVerilog HDL File  ; C:/Users/Fredy/Documents/CSE3341/cse-3341-fall-2026-term-project-floating-point-adder-fpcrz10/SystemVerilog/modular_exponent_subtractor.sv ;         ;
-; two_to_one_mux.sv                               ; yes             ; User SystemVerilog HDL File  ; C:/Users/Fredy/Documents/CSE3341/cse-3341-fall-2026-term-project-floating-point-adder-fpcrz10/Quartus/two_to_one_mux.sv                    ;         ;
-; ../SystemVerilog/barrel_right_shifter.sv        ; yes             ; User SystemVerilog HDL File  ; C:/Users/Fredy/Documents/CSE3341/cse-3341-fall-2026-term-project-floating-point-adder-fpcrz10/SystemVerilog/barrel_right_shifter.sv        ;         ;
-; ../SystemVerilog/barrel_shifter_mux.sv          ; yes             ; User SystemVerilog HDL File  ; C:/Users/Fredy/Documents/CSE3341/cse-3341-fall-2026-term-project-floating-point-adder-fpcrz10/SystemVerilog/barrel_shifter_mux.sv          ;         ;
-; ../SystemVerilog/mantissa_shifter_mux.sv        ; yes             ; User SystemVerilog HDL File  ; C:/Users/Fredy/Documents/CSE3341/cse-3341-fall-2026-term-project-floating-point-adder-fpcrz10/SystemVerilog/mantissa_shifter_mux.sv        ;         ;
-; ../SystemVerilog/exponent_inc_mux.sv            ; yes             ; User SystemVerilog HDL File  ; C:/Users/Fredy/Documents/CSE3341/cse-3341-fall-2026-term-project-floating-point-adder-fpcrz10/SystemVerilog/exponent_inc_mux.sv            ;         ;
-; ../SystemVerilog/exponentIncrementor.sv         ; yes             ; User SystemVerilog HDL File  ; C:/Users/Fredy/Documents/CSE3341/cse-3341-fall-2026-term-project-floating-point-adder-fpcrz10/SystemVerilog/exponentIncrementor.sv         ;         ;
-; ../SystemVerilog/mantissa_normalizer.sv         ; yes             ; User SystemVerilog HDL File  ; C:/Users/Fredy/Documents/CSE3341/cse-3341-fall-2026-term-project-floating-point-adder-fpcrz10/SystemVerilog/mantissa_normalizer.sv         ;         ;
-+-------------------------------------------------+-----------------+------------------------------+--------------------------------------------------------------------------------------------------------------------------------------------+---------+
++-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+; Analysis & Synthesis Source Files Read                                                                                                                                                                                              ;
++---------------------------------------+-----------------+------------------------------+----------------------------------------------------------------------------------------------------------------------------------+---------+
+; File Name with User-Entered Path      ; Used in Netlist ; File Type                    ; File Name with Absolute Path                                                                                                     ; Library ;
++---------------------------------------+-----------------+------------------------------+----------------------------------------------------------------------------------------------------------------------------------+---------+
+; ../src/twoSIGN.sv                     ; yes             ; User SystemVerilog HDL File  ; C:/Users/Fredy/Documents/CSE3341/cse-3341-fall-2026-term-project-floating-point-adder-fpcrz10/src/twoSIGN.sv                     ;         ;
+; ../src/RCA.sv                         ; yes             ; User SystemVerilog HDL File  ; C:/Users/Fredy/Documents/CSE3341/cse-3341-fall-2026-term-project-floating-point-adder-fpcrz10/src/RCA.sv                         ;         ;
+; ../src/modular_exponent_subtractor.sv ; yes             ; User SystemVerilog HDL File  ; C:/Users/Fredy/Documents/CSE3341/cse-3341-fall-2026-term-project-floating-point-adder-fpcrz10/src/modular_exponent_subtractor.sv ;         ;
+; ../src/mantissa_shifter_mux.sv        ; yes             ; User SystemVerilog HDL File  ; C:/Users/Fredy/Documents/CSE3341/cse-3341-fall-2026-term-project-floating-point-adder-fpcrz10/src/mantissa_shifter_mux.sv        ;         ;
+; ../src/mantissa_normalizer.sv         ; yes             ; User SystemVerilog HDL File  ; C:/Users/Fredy/Documents/CSE3341/cse-3341-fall-2026-term-project-floating-point-adder-fpcrz10/src/mantissa_normalizer.sv         ;         ;
+; ../src/halfADDER.sv                   ; yes             ; User SystemVerilog HDL File  ; C:/Users/Fredy/Documents/CSE3341/cse-3341-fall-2026-term-project-floating-point-adder-fpcrz10/src/halfADDER.sv                   ;         ;
+; ../src/fullAdder.sv                   ; yes             ; User SystemVerilog HDL File  ; C:/Users/Fredy/Documents/CSE3341/cse-3341-fall-2026-term-project-floating-point-adder-fpcrz10/src/fullAdder.sv                   ;         ;
+; ../src/exponentIncrementor.sv         ; yes             ; User SystemVerilog HDL File  ; C:/Users/Fredy/Documents/CSE3341/cse-3341-fall-2026-term-project-floating-point-adder-fpcrz10/src/exponentIncrementor.sv         ;         ;
+; ../src/exponent_inc_mux.sv            ; yes             ; User SystemVerilog HDL File  ; C:/Users/Fredy/Documents/CSE3341/cse-3341-fall-2026-term-project-floating-point-adder-fpcrz10/src/exponent_inc_mux.sv            ;         ;
+; ../src/barrel_shifter_mux.sv          ; yes             ; User SystemVerilog HDL File  ; C:/Users/Fredy/Documents/CSE3341/cse-3341-fall-2026-term-project-floating-point-adder-fpcrz10/src/barrel_shifter_mux.sv          ;         ;
+; ../src/barrel_right_shifter.sv        ; yes             ; User SystemVerilog HDL File  ; C:/Users/Fredy/Documents/CSE3341/cse-3341-fall-2026-term-project-floating-point-adder-fpcrz10/src/barrel_right_shifter.sv        ;         ;
+; floating_point_adder.sv               ; yes             ; User SystemVerilog HDL File  ; C:/Users/Fredy/Documents/CSE3341/cse-3341-fall-2026-term-project-floating-point-adder-fpcrz10/Quartus/floating_point_adder.sv    ;         ;
+; two_to_one_mux.sv                     ; yes             ; User SystemVerilog HDL File  ; C:/Users/Fredy/Documents/CSE3341/cse-3341-fall-2026-term-project-floating-point-adder-fpcrz10/Quartus/two_to_one_mux.sv          ;         ;
++---------------------------------------+-----------------+------------------------------+----------------------------------------------------------------------------------------------------------------------------------+---------+
 
 
 +-----------------------------------------------------------------------------------------------------------------------------------------------------------------------+
@@ -613,50 +613,52 @@ Note: In order to hide this table in the UI and the text report file, please set
 Info: *******************************************************************
 Info: Running Quartus Prime Analysis & Synthesis
     Info: Version 25.1std.0 Build 1129 10/21/2025 SC Lite Edition
-    Info: Processing started: Mon Nov 30 00:43:14 2026
+    Info: Processing started: Mon Nov 30 09:59:17 2026
 Info: Command: quartus_map --read_settings_files=on --write_settings_files=off floating_point_adder -c floating_point_adder
 Warning (18236): Number of processors has not been specified which may cause overloading on shared machines.  Set the global assignment NUM_PARALLEL_PROCESSORS in your QSF to an appropriate value for best performance.
 Info (20030): Parallel compilation is enabled and will use 8 of the 8 processors detected
-Info (12021): Found 1 design units, including 1 entities, in source file /users/fredy/documents/cse3341/cse-3341-fall-2026-term-project-floating-point-adder-fpcrz10/systemverilog/halfadder.sv
-    Info (12023): Found entity 1: halfADDER File: C:/Users/Fredy/Documents/CSE3341/cse-3341-fall-2026-term-project-floating-point-adder-fpcrz10/SystemVerilog/halfADDER.sv Line: 1
-Info (12021): Found 1 design units, including 1 entities, in source file /users/fredy/documents/cse3341/cse-3341-fall-2026-term-project-floating-point-adder-fpcrz10/systemverilog/twosign.sv
-    Info (12023): Found entity 1: twoSIGN File: C:/Users/Fredy/Documents/CSE3341/cse-3341-fall-2026-term-project-floating-point-adder-fpcrz10/SystemVerilog/twoSIGN.sv Line: 1
-Info (12021): Found 1 design units, including 1 entities, in source file /users/fredy/documents/cse3341/cse-3341-fall-2026-term-project-floating-point-adder-fpcrz10/systemverilog/rca.sv
-    Info (12023): Found entity 1: RCA File: C:/Users/Fredy/Documents/CSE3341/cse-3341-fall-2026-term-project-floating-point-adder-fpcrz10/SystemVerilog/RCA.sv Line: 1
-Info (12021): Found 1 design units, including 1 entities, in source file /users/fredy/documents/cse3341/cse-3341-fall-2026-term-project-floating-point-adder-fpcrz10/systemverilog/fulladder.sv
-    Info (12023): Found entity 1: fullAdder File: C:/Users/Fredy/Documents/CSE3341/cse-3341-fall-2026-term-project-floating-point-adder-fpcrz10/SystemVerilog/fullAdder.sv Line: 2
+Info (12021): Found 1 design units, including 1 entities, in source file /users/fredy/documents/cse3341/cse-3341-fall-2026-term-project-floating-point-adder-fpcrz10/src/twosign.sv
+    Info (12023): Found entity 1: twoSIGN File: C:/Users/Fredy/Documents/CSE3341/cse-3341-fall-2026-term-project-floating-point-adder-fpcrz10/src/twoSIGN.sv Line: 1
+Info (12021): Found 1 design units, including 1 entities, in source file /users/fredy/documents/cse3341/cse-3341-fall-2026-term-project-floating-point-adder-fpcrz10/src/rca.sv
+    Info (12023): Found entity 1: RCA File: C:/Users/Fredy/Documents/CSE3341/cse-3341-fall-2026-term-project-floating-point-adder-fpcrz10/src/RCA.sv Line: 1
+Info (12021): Found 1 design units, including 1 entities, in source file /users/fredy/documents/cse3341/cse-3341-fall-2026-term-project-floating-point-adder-fpcrz10/src/modular_exponent_subtractor.sv
+    Info (12023): Found entity 1: modular_exponent_subtractor File: C:/Users/Fredy/Documents/CSE3341/cse-3341-fall-2026-term-project-floating-point-adder-fpcrz10/src/modular_exponent_subtractor.sv Line: 1
+Info (12021): Found 1 design units, including 1 entities, in source file /users/fredy/documents/cse3341/cse-3341-fall-2026-term-project-floating-point-adder-fpcrz10/src/mantissa_shifter_mux.sv
+    Info (12023): Found entity 1: mantissa_shifter_mux File: C:/Users/Fredy/Documents/CSE3341/cse-3341-fall-2026-term-project-floating-point-adder-fpcrz10/src/mantissa_shifter_mux.sv Line: 1
+Info (12021): Found 1 design units, including 1 entities, in source file /users/fredy/documents/cse3341/cse-3341-fall-2026-term-project-floating-point-adder-fpcrz10/src/mantissa_normalizer.sv
+    Info (12023): Found entity 1: mantissa_normalizer File: C:/Users/Fredy/Documents/CSE3341/cse-3341-fall-2026-term-project-floating-point-adder-fpcrz10/src/mantissa_normalizer.sv Line: 1
+Info (12021): Found 1 design units, including 1 entities, in source file /users/fredy/documents/cse3341/cse-3341-fall-2026-term-project-floating-point-adder-fpcrz10/src/halfadder.sv
+    Info (12023): Found entity 1: halfADDER File: C:/Users/Fredy/Documents/CSE3341/cse-3341-fall-2026-term-project-floating-point-adder-fpcrz10/src/halfADDER.sv Line: 1
+Info (12021): Found 1 design units, including 1 entities, in source file /users/fredy/documents/cse3341/cse-3341-fall-2026-term-project-floating-point-adder-fpcrz10/src/fulladder.sv
+    Info (12023): Found entity 1: fullAdder File: C:/Users/Fredy/Documents/CSE3341/cse-3341-fall-2026-term-project-floating-point-adder-fpcrz10/src/fullAdder.sv Line: 2
+Info (12021): Found 1 design units, including 1 entities, in source file /users/fredy/documents/cse3341/cse-3341-fall-2026-term-project-floating-point-adder-fpcrz10/src/exponentincrementor.sv
+    Info (12023): Found entity 1: exponentIncrementor File: C:/Users/Fredy/Documents/CSE3341/cse-3341-fall-2026-term-project-floating-point-adder-fpcrz10/src/exponentIncrementor.sv Line: 1
+Info (12021): Found 1 design units, including 1 entities, in source file /users/fredy/documents/cse3341/cse-3341-fall-2026-term-project-floating-point-adder-fpcrz10/src/exponent_inc_mux.sv
+    Info (12023): Found entity 1: exponent_inc_mux File: C:/Users/Fredy/Documents/CSE3341/cse-3341-fall-2026-term-project-floating-point-adder-fpcrz10/src/exponent_inc_mux.sv Line: 1
+Info (12021): Found 1 design units, including 1 entities, in source file /users/fredy/documents/cse3341/cse-3341-fall-2026-term-project-floating-point-adder-fpcrz10/src/carryselectadder.sv
+    Info (12023): Found entity 1: CarrySelectAdder File: C:/Users/Fredy/Documents/CSE3341/cse-3341-fall-2026-term-project-floating-point-adder-fpcrz10/src/CarrySelectAdder.sv Line: 1
+Info (12021): Found 1 design units, including 1 entities, in source file /users/fredy/documents/cse3341/cse-3341-fall-2026-term-project-floating-point-adder-fpcrz10/src/barrel_shifter_mux.sv
+    Info (12023): Found entity 1: barrel_shifter_mux File: C:/Users/Fredy/Documents/CSE3341/cse-3341-fall-2026-term-project-floating-point-adder-fpcrz10/src/barrel_shifter_mux.sv Line: 1
+Info (12021): Found 1 design units, including 1 entities, in source file /users/fredy/documents/cse3341/cse-3341-fall-2026-term-project-floating-point-adder-fpcrz10/src/barrel_right_shifter.sv
+    Info (12023): Found entity 1: barrel_right_shifter File: C:/Users/Fredy/Documents/CSE3341/cse-3341-fall-2026-term-project-floating-point-adder-fpcrz10/src/barrel_right_shifter.sv Line: 1
 Info (12021): Found 1 design units, including 1 entities, in source file floating_point_adder.sv
     Info (12023): Found entity 1: floating_point_adder File: C:/Users/Fredy/Documents/CSE3341/cse-3341-fall-2026-term-project-floating-point-adder-fpcrz10/Quartus/floating_point_adder.sv Line: 2
-Info (12021): Found 1 design units, including 1 entities, in source file /users/fredy/documents/cse3341/cse-3341-fall-2026-term-project-floating-point-adder-fpcrz10/systemverilog/modular_exponent_subtractor.sv
-    Info (12023): Found entity 1: modular_exponent_subtractor File: C:/Users/Fredy/Documents/CSE3341/cse-3341-fall-2026-term-project-floating-point-adder-fpcrz10/SystemVerilog/modular_exponent_subtractor.sv Line: 1
 Info (12021): Found 1 design units, including 1 entities, in source file two_to_one_mux.sv
     Info (12023): Found entity 1: two_to_one_mux File: C:/Users/Fredy/Documents/CSE3341/cse-3341-fall-2026-term-project-floating-point-adder-fpcrz10/Quartus/two_to_one_mux.sv Line: 1
-Info (12021): Found 1 design units, including 1 entities, in source file /users/fredy/documents/cse3341/cse-3341-fall-2026-term-project-floating-point-adder-fpcrz10/systemverilog/barrel_right_shifter.sv
-    Info (12023): Found entity 1: barrel_right_shifter File: C:/Users/Fredy/Documents/CSE3341/cse-3341-fall-2026-term-project-floating-point-adder-fpcrz10/SystemVerilog/barrel_right_shifter.sv Line: 1
-Info (12021): Found 1 design units, including 1 entities, in source file /users/fredy/documents/cse3341/cse-3341-fall-2026-term-project-floating-point-adder-fpcrz10/systemverilog/barrel_shifter_mux.sv
-    Info (12023): Found entity 1: barrel_shifter_mux File: C:/Users/Fredy/Documents/CSE3341/cse-3341-fall-2026-term-project-floating-point-adder-fpcrz10/SystemVerilog/barrel_shifter_mux.sv Line: 1
-Info (12021): Found 1 design units, including 1 entities, in source file /users/fredy/documents/cse3341/cse-3341-fall-2026-term-project-floating-point-adder-fpcrz10/systemverilog/mantissa_shifter_mux.sv
-    Info (12023): Found entity 1: mantissa_shifter_mux File: C:/Users/Fredy/Documents/CSE3341/cse-3341-fall-2026-term-project-floating-point-adder-fpcrz10/SystemVerilog/mantissa_shifter_mux.sv Line: 1
-Info (12021): Found 1 design units, including 1 entities, in source file /users/fredy/documents/cse3341/cse-3341-fall-2026-term-project-floating-point-adder-fpcrz10/systemverilog/exponent_inc_mux.sv
-    Info (12023): Found entity 1: exponent_inc_mux File: C:/Users/Fredy/Documents/CSE3341/cse-3341-fall-2026-term-project-floating-point-adder-fpcrz10/SystemVerilog/exponent_inc_mux.sv Line: 1
-Info (12021): Found 1 design units, including 1 entities, in source file /users/fredy/documents/cse3341/cse-3341-fall-2026-term-project-floating-point-adder-fpcrz10/systemverilog/exponentincrementor.sv
-    Info (12023): Found entity 1: exponentIncrementor File: C:/Users/Fredy/Documents/CSE3341/cse-3341-fall-2026-term-project-floating-point-adder-fpcrz10/SystemVerilog/exponentIncrementor.sv Line: 1
-Info (12021): Found 1 design units, including 1 entities, in source file /users/fredy/documents/cse3341/cse-3341-fall-2026-term-project-floating-point-adder-fpcrz10/systemverilog/mantissa_normalizer.sv
-    Info (12023): Found entity 1: mantissa_normalizer File: C:/Users/Fredy/Documents/CSE3341/cse-3341-fall-2026-term-project-floating-point-adder-fpcrz10/SystemVerilog/mantissa_normalizer.sv Line: 1
 Info (12127): Elaborating entity "floating_point_adder" for the top level hierarchy
 Info (12128): Elaborating entity "modular_exponent_subtractor" for hierarchy "modular_exponent_subtractor:modular_exponent_subtractor_inst" File: C:/Users/Fredy/Documents/CSE3341/cse-3341-fall-2026-term-project-floating-point-adder-fpcrz10/Quartus/floating_point_adder.sv Line: 20
-Info (12128): Elaborating entity "RCA" for hierarchy "modular_exponent_subtractor:modular_exponent_subtractor_inst|RCA:RCA_inst" File: C:/Users/Fredy/Documents/CSE3341/cse-3341-fall-2026-term-project-floating-point-adder-fpcrz10/SystemVerilog/modular_exponent_subtractor.sv Line: 17
-Info (12128): Elaborating entity "fullAdder" for hierarchy "modular_exponent_subtractor:modular_exponent_subtractor_inst|RCA:RCA_inst|fullAdder:FullAdder[0].fullAdder_inst" File: C:/Users/Fredy/Documents/CSE3341/cse-3341-fall-2026-term-project-floating-point-adder-fpcrz10/SystemVerilog/RCA.sv Line: 24
-Info (12128): Elaborating entity "twoSIGN" for hierarchy "modular_exponent_subtractor:modular_exponent_subtractor_inst|twoSIGN:twoSIGN_inst" File: C:/Users/Fredy/Documents/CSE3341/cse-3341-fall-2026-term-project-floating-point-adder-fpcrz10/SystemVerilog/modular_exponent_subtractor.sv Line: 23
-Info (12128): Elaborating entity "halfADDER" for hierarchy "modular_exponent_subtractor:modular_exponent_subtractor_inst|twoSIGN:twoSIGN_inst|halfADDER:twosFor[0].halfADDER_inst1" File: C:/Users/Fredy/Documents/CSE3341/cse-3341-fall-2026-term-project-floating-point-adder-fpcrz10/SystemVerilog/twoSIGN.sv Line: 19
-Info (12128): Elaborating entity "two_to_one_mux" for hierarchy "modular_exponent_subtractor:modular_exponent_subtractor_inst|two_to_one_mux:two_to_one_mux_inst" File: C:/Users/Fredy/Documents/CSE3341/cse-3341-fall-2026-term-project-floating-point-adder-fpcrz10/SystemVerilog/modular_exponent_subtractor.sv Line: 31
+Info (12128): Elaborating entity "RCA" for hierarchy "modular_exponent_subtractor:modular_exponent_subtractor_inst|RCA:RCA_inst" File: C:/Users/Fredy/Documents/CSE3341/cse-3341-fall-2026-term-project-floating-point-adder-fpcrz10/src/modular_exponent_subtractor.sv Line: 17
+Info (12128): Elaborating entity "fullAdder" for hierarchy "modular_exponent_subtractor:modular_exponent_subtractor_inst|RCA:RCA_inst|fullAdder:FullAdder[0].fullAdder_inst" File: C:/Users/Fredy/Documents/CSE3341/cse-3341-fall-2026-term-project-floating-point-adder-fpcrz10/src/RCA.sv Line: 24
+Info (12128): Elaborating entity "twoSIGN" for hierarchy "modular_exponent_subtractor:modular_exponent_subtractor_inst|twoSIGN:twoSIGN_inst" File: C:/Users/Fredy/Documents/CSE3341/cse-3341-fall-2026-term-project-floating-point-adder-fpcrz10/src/modular_exponent_subtractor.sv Line: 23
+Info (12128): Elaborating entity "halfADDER" for hierarchy "modular_exponent_subtractor:modular_exponent_subtractor_inst|twoSIGN:twoSIGN_inst|halfADDER:twosFor[0].halfADDER_inst1" File: C:/Users/Fredy/Documents/CSE3341/cse-3341-fall-2026-term-project-floating-point-adder-fpcrz10/src/twoSIGN.sv Line: 19
+Info (12128): Elaborating entity "two_to_one_mux" for hierarchy "modular_exponent_subtractor:modular_exponent_subtractor_inst|two_to_one_mux:two_to_one_mux_inst" File: C:/Users/Fredy/Documents/CSE3341/cse-3341-fall-2026-term-project-floating-point-adder-fpcrz10/src/modular_exponent_subtractor.sv Line: 31
 Info (12128): Elaborating entity "mantissa_shifter_mux" for hierarchy "mantissa_shifter_mux:mantissa_shifter_mux_inst" File: C:/Users/Fredy/Documents/CSE3341/cse-3341-fall-2026-term-project-floating-point-adder-fpcrz10/Quartus/floating_point_adder.sv Line: 28
 Info (12128): Elaborating entity "barrel_right_shifter" for hierarchy "barrel_right_shifter:mantissa_right_shifter" File: C:/Users/Fredy/Documents/CSE3341/cse-3341-fall-2026-term-project-floating-point-adder-fpcrz10/Quartus/floating_point_adder.sv Line: 43
-Info (12128): Elaborating entity "barrel_shifter_mux" for hierarchy "barrel_right_shifter:mantissa_right_shifter|barrel_shifter_mux:shift8[0].mux3" File: C:/Users/Fredy/Documents/CSE3341/cse-3341-fall-2026-term-project-floating-point-adder-fpcrz10/SystemVerilog/barrel_right_shifter.sv Line: 19
+Info (12128): Elaborating entity "barrel_shifter_mux" for hierarchy "barrel_right_shifter:mantissa_right_shifter|barrel_shifter_mux:shift8[0].mux3" File: C:/Users/Fredy/Documents/CSE3341/cse-3341-fall-2026-term-project-floating-point-adder-fpcrz10/src/barrel_right_shifter.sv Line: 19
 Info (12128): Elaborating entity "exponent_inc_mux" for hierarchy "exponent_inc_mux:exponent_inc_mux_inst" File: C:/Users/Fredy/Documents/CSE3341/cse-3341-fall-2026-term-project-floating-point-adder-fpcrz10/Quartus/floating_point_adder.sv Line: 51
 Info (12128): Elaborating entity "RCA" for hierarchy "RCA:RCA_inst" File: C:/Users/Fredy/Documents/CSE3341/cse-3341-fall-2026-term-project-floating-point-adder-fpcrz10/Quartus/floating_point_adder.sv Line: 60
 Info (12128): Elaborating entity "exponentIncrementor" for hierarchy "exponentIncrementor:exponentIncrementor_inst" File: C:/Users/Fredy/Documents/CSE3341/cse-3341-fall-2026-term-project-floating-point-adder-fpcrz10/Quartus/floating_point_adder.sv Line: 67
-Warning (10230): Verilog HDL assignment warning at exponentIncrementor.sv(11): truncated value with size 32 to match size of target (5) File: C:/Users/Fredy/Documents/CSE3341/cse-3341-fall-2026-term-project-floating-point-adder-fpcrz10/SystemVerilog/exponentIncrementor.sv Line: 11
+Warning (10230): Verilog HDL assignment warning at exponentIncrementor.sv(11): truncated value with size 32 to match size of target (5) File: C:/Users/Fredy/Documents/CSE3341/cse-3341-fall-2026-term-project-floating-point-adder-fpcrz10/src/exponentIncrementor.sv Line: 11
 Info (12128): Elaborating entity "mantissa_normalizer" for hierarchy "mantissa_normalizer:mantissa_normalizer_inst" File: C:/Users/Fredy/Documents/CSE3341/cse-3341-fall-2026-term-project-floating-point-adder-fpcrz10/Quartus/floating_point_adder.sv Line: 74
 Warning (12241): 3 hierarchies have connectivity warnings - see the Connectivity Checks report folder
 Info (286030): Timing-Driven Synthesis is running
@@ -671,8 +673,8 @@ Info (21057): Implemented 152 device resources after synthesis - the final resou
     Info (21061): Implemented 105 logic cells
 Info: Quartus Prime Analysis & Synthesis was successful. 0 errors, 6 warnings
     Info: Peak virtual memory: 4800 megabytes
-    Info: Processing ended: Mon Nov 30 00:43:24 2026
+    Info: Processing ended: Mon Nov 30 09:59:27 2026
     Info: Elapsed time: 00:00:10
-    Info: Total CPU time (on all processors): 00:00:20
+    Info: Total CPU time (on all processors): 00:00:19
 
 
