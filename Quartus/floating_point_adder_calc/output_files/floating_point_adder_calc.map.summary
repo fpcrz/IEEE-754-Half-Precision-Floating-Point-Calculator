@@ -1,12 +1,12 @@
-Analysis & Synthesis Status : Successful - Mon Nov 30 11:43:04 2026
+Analysis & Synthesis Status : Successful - Mon Nov 30 14:01:04 2026
 Quartus Prime Version : 25.1std.0 Build 1129 10/21/2025 SC Lite Edition
 Revision Name : floating_point_adder_calc
 Top-level Entity Name : floating_point_adder_calc
 Family : MAX 10
-Total logic elements : 172
-    Total combinational functions : 148
-    Dedicated logic registers : 95
-Total registers : 95
+Total logic elements : 329
+    Total combinational functions : 267
+    Dedicated logic registers : 143
+Total registers : 143
 Total pins : 24
 Total virtual pins : 0
 Total memory bits : 0

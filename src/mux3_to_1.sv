@@ -1,22 +1,22 @@
 module mux3_to_1
 (
-	input logic loadA, loadB, loadSum,
-	input logic [15:0] num, sum,
-	output logic [15:0] displayNum
+    input logic clk,
+    input logic loadA, loadB, loadSum,
+    input logic [15:0] num, sum,
+    output logic [15:0] displayNum, regA, regB
 );
 
-always_comb begin
-	if(!loadA) begin
-		displayNum = num;
+always_ff @(posedge clk) begin
+	if (!loadA) begin
+		regA <= num;
+		displayNum <= regA;
 	end
 	else if(!loadB) begin
-		displayNum = num;
+		regB <= num;
+		displayNum <= regB;
 	end
 	else if (!loadSum) begin
-		displayNum = sum;
-	end
-	else begin
-		displayNum = num;
+		displayNum <= sum;
 	end
 end
 

@@ -16,7 +16,7 @@ RCA #(3'd5) RCA_inst
 	.Sum(sum) 	// output [(N-1):0] Sum_sig
 );
 
-twoSIGN twoSIGN_inst
+twoSIGN #(5) twoSIGN_inst
 (
 	.A(sum) ,	// input [(N-1):0] A_sig
 	.B(twoSign_out) 	// output [(N-1):0] B_sig
