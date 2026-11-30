@@ -1,0 +1,1035 @@
+|floating_point_adder
+a[0] => a[0].IN2
+a[1] => a[1].IN2
+a[2] => a[2].IN2
+a[3] => a[3].IN2
+a[4] => a[4].IN2
+a[5] => a[5].IN2
+a[6] => a[6].IN2
+a[7] => a[7].IN2
+a[8] => a[8].IN2
+a[9] => a[9].IN2
+a[10] => a[10].IN2
+a[11] => a[11].IN2
+a[12] => a[12].IN2
+a[13] => a[13].IN2
+a[14] => a[14].IN2
+a[15] => ~NO_FANOUT~
+b[0] => b[0].IN2
+b[1] => b[1].IN2
+b[2] => b[2].IN2
+b[3] => b[3].IN2
+b[4] => b[4].IN2
+b[5] => b[5].IN2
+b[6] => b[6].IN2
+b[7] => b[7].IN2
+b[8] => b[8].IN2
+b[9] => b[9].IN2
+b[10] => b[10].IN2
+b[11] => b[11].IN2
+b[12] => b[12].IN2
+b[13] => b[13].IN2
+b[14] => b[14].IN2
+b[15] => ~NO_FANOUT~
+exponent[0] <= exponentIncrementor:exponentIncrementor_inst.out
+exponent[1] <= exponentIncrementor:exponentIncrementor_inst.out
+exponent[2] <= exponentIncrementor:exponentIncrementor_inst.out
+exponent[3] <= exponentIncrementor:exponentIncrementor_inst.out
+exponent[4] <= exponentIncrementor:exponentIncrementor_inst.out
+mantissa[0] <= mantissa_normalizer:mantissa_normalizer_inst.out
+mantissa[1] <= mantissa_normalizer:mantissa_normalizer_inst.out
+mantissa[2] <= mantissa_normalizer:mantissa_normalizer_inst.out
+mantissa[3] <= mantissa_normalizer:mantissa_normalizer_inst.out
+mantissa[4] <= mantissa_normalizer:mantissa_normalizer_inst.out
+mantissa[5] <= mantissa_normalizer:mantissa_normalizer_inst.out
+mantissa[6] <= mantissa_normalizer:mantissa_normalizer_inst.out
+mantissa[7] <= mantissa_normalizer:mantissa_normalizer_inst.out
+mantissa[8] <= mantissa_normalizer:mantissa_normalizer_inst.out
+mantissa[9] <= mantissa_normalizer:mantissa_normalizer_inst.out
+
+
+|floating_point_adder|modular_exponent_subtractor:modular_exponent_subtractor_inst
+a[0] => a[0].IN1
+a[1] => a[1].IN1
+a[2] => a[2].IN1
+a[3] => a[3].IN1
+a[4] => a[4].IN1
+b[0] => b[0].IN1
+b[1] => b[1].IN1
+b[2] => b[2].IN1
+b[3] => b[3].IN1
+b[4] => b[4].IN1
+cout <= cout.DB_MAX_OUTPUT_PORT_TYPE
+out[0] <= two_to_one_mux:two_to_one_mux_inst.out
+out[1] <= two_to_one_mux:two_to_one_mux_inst.out
+out[2] <= two_to_one_mux:two_to_one_mux_inst.out
+out[3] <= two_to_one_mux:two_to_one_mux_inst.out
+out[4] <= two_to_one_mux:two_to_one_mux_inst.out
+
+
+|floating_point_adder|modular_exponent_subtractor:modular_exponent_subtractor_inst|RCA:RCA_inst
+A[0] => A[0].IN1
+A[1] => A[1].IN1
+A[2] => A[2].IN1
+A[3] => A[3].IN1
+A[4] => A[4].IN1
+B[0] => comb.IN0
+B[1] => comb.IN0
+B[2] => comb.IN0
+B[3] => comb.IN0
+B[4] => comb.IN0
+Cin => C[0].IN1
+Cout <= fullAdder:FullAdder[4].fullAdder_inst.couti
+Sum[0] <= fullAdder:FullAdder[0].fullAdder_inst.si
+Sum[1] <= fullAdder:FullAdder[1].fullAdder_inst.si
+Sum[2] <= fullAdder:FullAdder[2].fullAdder_inst.si
+Sum[3] <= fullAdder:FullAdder[3].fullAdder_inst.si
+Sum[4] <= fullAdder:FullAdder[4].fullAdder_inst.si
+
+
+|floating_point_adder|modular_exponent_subtractor:modular_exponent_subtractor_inst|RCA:RCA_inst|fullAdder:FullAdder[0].fullAdder_inst
+ai => si.IN0
+ai => couti.IN0
+ai => couti.IN0
+bi => si.IN1
+bi => couti.IN1
+bi => couti.IN0
+cini => si.IN1
+cini => couti.IN1
+cini => couti.IN1
+si <= si.DB_MAX_OUTPUT_PORT_TYPE
+couti <= couti.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|floating_point_adder|modular_exponent_subtractor:modular_exponent_subtractor_inst|RCA:RCA_inst|fullAdder:FullAdder[1].fullAdder_inst
+ai => si.IN0
+ai => couti.IN0
+ai => couti.IN0
+bi => si.IN1
+bi => couti.IN1
+bi => couti.IN0
+cini => si.IN1
+cini => couti.IN1
+cini => couti.IN1
+si <= si.DB_MAX_OUTPUT_PORT_TYPE
+couti <= couti.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|floating_point_adder|modular_exponent_subtractor:modular_exponent_subtractor_inst|RCA:RCA_inst|fullAdder:FullAdder[2].fullAdder_inst
+ai => si.IN0
+ai => couti.IN0
+ai => couti.IN0
+bi => si.IN1
+bi => couti.IN1
+bi => couti.IN0
+cini => si.IN1
+cini => couti.IN1
+cini => couti.IN1
+si <= si.DB_MAX_OUTPUT_PORT_TYPE
+couti <= couti.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|floating_point_adder|modular_exponent_subtractor:modular_exponent_subtractor_inst|RCA:RCA_inst|fullAdder:FullAdder[3].fullAdder_inst
+ai => si.IN0
+ai => couti.IN0
+ai => couti.IN0
+bi => si.IN1
+bi => couti.IN1
+bi => couti.IN0
+cini => si.IN1
+cini => couti.IN1
+cini => couti.IN1
+si <= si.DB_MAX_OUTPUT_PORT_TYPE
+couti <= couti.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|floating_point_adder|modular_exponent_subtractor:modular_exponent_subtractor_inst|RCA:RCA_inst|fullAdder:FullAdder[4].fullAdder_inst
+ai => si.IN0
+ai => couti.IN0
+ai => couti.IN0
+bi => si.IN1
+bi => couti.IN1
+bi => couti.IN0
+cini => si.IN1
+cini => couti.IN1
+cini => couti.IN1
+si <= si.DB_MAX_OUTPUT_PORT_TYPE
+couti <= couti.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|floating_point_adder|modular_exponent_subtractor:modular_exponent_subtractor_inst|twoSIGN:twoSIGN_inst
+A[0] => comb.IN0
+A[1] => comb.IN0
+A[2] => comb.IN0
+A[3] => comb.IN0
+A[4] => comb.IN0
+A[5] => comb.IN0
+A[6] => comb.IN0
+A[7] => ha[0].IN1
+B[0] <= halfADDER:twosFor[0].halfADDER_inst1.s
+B[1] <= halfADDER:twosFor[1].halfADDER_inst1.s
+B[2] <= halfADDER:twosFor[2].halfADDER_inst1.s
+B[3] <= halfADDER:twosFor[3].halfADDER_inst1.s
+B[4] <= halfADDER:twosFor[4].halfADDER_inst1.s
+B[5] <= halfADDER:twosFor[5].halfADDER_inst1.s
+B[6] <= halfADDER:twosFor[6].halfADDER_inst1.s
+B[7] <= halfADDER:twosFor[7].halfADDER_inst1.s
+
+
+|floating_point_adder|modular_exponent_subtractor:modular_exponent_subtractor_inst|twoSIGN:twoSIGN_inst|halfADDER:twosFor[0].halfADDER_inst1
+s <= comb.DB_MAX_OUTPUT_PORT_TYPE
+cout <= comb.DB_MAX_OUTPUT_PORT_TYPE
+a => comb.IN0
+a => comb.IN0
+b => comb.IN1
+b => comb.IN1
+
+
+|floating_point_adder|modular_exponent_subtractor:modular_exponent_subtractor_inst|twoSIGN:twoSIGN_inst|halfADDER:twosFor[1].halfADDER_inst1
+s <= comb.DB_MAX_OUTPUT_PORT_TYPE
+cout <= comb.DB_MAX_OUTPUT_PORT_TYPE
+a => comb.IN0
+a => comb.IN0
+b => comb.IN1
+b => comb.IN1
+
+
+|floating_point_adder|modular_exponent_subtractor:modular_exponent_subtractor_inst|twoSIGN:twoSIGN_inst|halfADDER:twosFor[2].halfADDER_inst1
+s <= comb.DB_MAX_OUTPUT_PORT_TYPE
+cout <= comb.DB_MAX_OUTPUT_PORT_TYPE
+a => comb.IN0
+a => comb.IN0
+b => comb.IN1
+b => comb.IN1
+
+
+|floating_point_adder|modular_exponent_subtractor:modular_exponent_subtractor_inst|twoSIGN:twoSIGN_inst|halfADDER:twosFor[3].halfADDER_inst1
+s <= comb.DB_MAX_OUTPUT_PORT_TYPE
+cout <= comb.DB_MAX_OUTPUT_PORT_TYPE
+a => comb.IN0
+a => comb.IN0
+b => comb.IN1
+b => comb.IN1
+
+
+|floating_point_adder|modular_exponent_subtractor:modular_exponent_subtractor_inst|twoSIGN:twoSIGN_inst|halfADDER:twosFor[4].halfADDER_inst1
+s <= comb.DB_MAX_OUTPUT_PORT_TYPE
+cout <= comb.DB_MAX_OUTPUT_PORT_TYPE
+a => comb.IN0
+a => comb.IN0
+b => comb.IN1
+b => comb.IN1
+
+
+|floating_point_adder|modular_exponent_subtractor:modular_exponent_subtractor_inst|twoSIGN:twoSIGN_inst|halfADDER:twosFor[5].halfADDER_inst1
+s <= comb.DB_MAX_OUTPUT_PORT_TYPE
+cout <= comb.DB_MAX_OUTPUT_PORT_TYPE
+a => comb.IN0
+a => comb.IN0
+b => comb.IN1
+b => comb.IN1
+
+
+|floating_point_adder|modular_exponent_subtractor:modular_exponent_subtractor_inst|twoSIGN:twoSIGN_inst|halfADDER:twosFor[6].halfADDER_inst1
+s <= comb.DB_MAX_OUTPUT_PORT_TYPE
+cout <= comb.DB_MAX_OUTPUT_PORT_TYPE
+a => comb.IN0
+a => comb.IN0
+b => comb.IN1
+b => comb.IN1
+
+
+|floating_point_adder|modular_exponent_subtractor:modular_exponent_subtractor_inst|twoSIGN:twoSIGN_inst|halfADDER:twosFor[7].halfADDER_inst1
+s <= comb.DB_MAX_OUTPUT_PORT_TYPE
+cout <= comb.DB_MAX_OUTPUT_PORT_TYPE
+a => comb.IN0
+a => comb.IN0
+b => comb.IN1
+b => comb.IN1
+
+
+|floating_point_adder|modular_exponent_subtractor:modular_exponent_subtractor_inst|two_to_one_mux:two_to_one_mux_inst
+a[0] => out.DATAB
+a[1] => out.DATAB
+a[2] => out.DATAB
+a[3] => out.DATAB
+a[4] => out.DATAB
+b[0] => out.DATAA
+b[1] => out.DATAA
+b[2] => out.DATAA
+b[3] => out.DATAA
+b[4] => out.DATAA
+carry => out.OUTPUTSELECT
+carry => out.OUTPUTSELECT
+carry => out.OUTPUTSELECT
+carry => out.OUTPUTSELECT
+carry => out.OUTPUTSELECT
+out[0] <= out.DB_MAX_OUTPUT_PORT_TYPE
+out[1] <= out.DB_MAX_OUTPUT_PORT_TYPE
+out[2] <= out.DB_MAX_OUTPUT_PORT_TYPE
+out[3] <= out.DB_MAX_OUTPUT_PORT_TYPE
+out[4] <= out.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|floating_point_adder|mantissa_shifter_mux:mantissa_shifter_mux_inst
+ma[0] => out.DATAA
+ma[1] => out.DATAA
+ma[2] => out.DATAA
+ma[3] => out.DATAA
+ma[4] => out.DATAA
+ma[5] => out.DATAA
+ma[6] => out.DATAA
+ma[7] => out.DATAA
+ma[8] => out.DATAA
+ma[9] => out.DATAA
+mb[0] => out.DATAB
+mb[1] => out.DATAB
+mb[2] => out.DATAB
+mb[3] => out.DATAB
+mb[4] => out.DATAB
+mb[5] => out.DATAB
+mb[6] => out.DATAB
+mb[7] => out.DATAB
+mb[8] => out.DATAB
+mb[9] => out.DATAB
+cin => out.OUTPUTSELECT
+cin => out.OUTPUTSELECT
+cin => out.OUTPUTSELECT
+cin => out.OUTPUTSELECT
+cin => out.OUTPUTSELECT
+cin => out.OUTPUTSELECT
+cin => out.OUTPUTSELECT
+cin => out.OUTPUTSELECT
+cin => out.OUTPUTSELECT
+cin => out.OUTPUTSELECT
+out[0] <= out.DB_MAX_OUTPUT_PORT_TYPE
+out[1] <= out.DB_MAX_OUTPUT_PORT_TYPE
+out[2] <= out.DB_MAX_OUTPUT_PORT_TYPE
+out[3] <= out.DB_MAX_OUTPUT_PORT_TYPE
+out[4] <= out.DB_MAX_OUTPUT_PORT_TYPE
+out[5] <= out.DB_MAX_OUTPUT_PORT_TYPE
+out[6] <= out.DB_MAX_OUTPUT_PORT_TYPE
+out[7] <= out.DB_MAX_OUTPUT_PORT_TYPE
+out[8] <= out.DB_MAX_OUTPUT_PORT_TYPE
+out[9] <= out.DB_MAX_OUTPUT_PORT_TYPE
+out[10] <= <VCC>
+
+
+|floating_point_adder|mantissa_shifter_mux:mantissa_adder_mux
+ma[0] => out.DATAA
+ma[1] => out.DATAA
+ma[2] => out.DATAA
+ma[3] => out.DATAA
+ma[4] => out.DATAA
+ma[5] => out.DATAA
+ma[6] => out.DATAA
+ma[7] => out.DATAA
+ma[8] => out.DATAA
+ma[9] => out.DATAA
+mb[0] => out.DATAB
+mb[1] => out.DATAB
+mb[2] => out.DATAB
+mb[3] => out.DATAB
+mb[4] => out.DATAB
+mb[5] => out.DATAB
+mb[6] => out.DATAB
+mb[7] => out.DATAB
+mb[8] => out.DATAB
+mb[9] => out.DATAB
+cin => out.OUTPUTSELECT
+cin => out.OUTPUTSELECT
+cin => out.OUTPUTSELECT
+cin => out.OUTPUTSELECT
+cin => out.OUTPUTSELECT
+cin => out.OUTPUTSELECT
+cin => out.OUTPUTSELECT
+cin => out.OUTPUTSELECT
+cin => out.OUTPUTSELECT
+cin => out.OUTPUTSELECT
+out[0] <= out.DB_MAX_OUTPUT_PORT_TYPE
+out[1] <= out.DB_MAX_OUTPUT_PORT_TYPE
+out[2] <= out.DB_MAX_OUTPUT_PORT_TYPE
+out[3] <= out.DB_MAX_OUTPUT_PORT_TYPE
+out[4] <= out.DB_MAX_OUTPUT_PORT_TYPE
+out[5] <= out.DB_MAX_OUTPUT_PORT_TYPE
+out[6] <= out.DB_MAX_OUTPUT_PORT_TYPE
+out[7] <= out.DB_MAX_OUTPUT_PORT_TYPE
+out[8] <= out.DB_MAX_OUTPUT_PORT_TYPE
+out[9] <= out.DB_MAX_OUTPUT_PORT_TYPE
+out[10] <= <VCC>
+
+
+|floating_point_adder|barrel_right_shifter:mantissa_right_shifter
+a[0] => a[0].IN1
+a[1] => a[1].IN1
+a[2] => a[2].IN1
+a[3] => a[3].IN1
+a[4] => a[4].IN1
+a[5] => a[5].IN1
+a[6] => a[6].IN1
+a[7] => a[7].IN1
+a[8] => a[8].IN2
+a[9] => a[9].IN2
+a[10] => a[10].IN2
+shift[0] => shift[0].IN11
+shift[1] => shift[1].IN11
+shift[2] => shift[2].IN11
+shift[3] => shift[3].IN11
+y[0] <= barrel_shifter_mux:shift1[0].mux0.out
+y[1] <= barrel_shifter_mux:shift1[1].mux0.out
+y[2] <= barrel_shifter_mux:shift1[2].mux0.out
+y[3] <= barrel_shifter_mux:shift1[3].mux0.out
+y[4] <= barrel_shifter_mux:shift1[4].mux0.out
+y[5] <= barrel_shifter_mux:shift1[5].mux0.out
+y[6] <= barrel_shifter_mux:shift1[6].mux0.out
+y[7] <= barrel_shifter_mux:shift1[7].mux0.out
+y[8] <= barrel_shifter_mux:shift1[8].mux0.out
+y[9] <= barrel_shifter_mux:shift1[9].mux0.out
+y[10] <= barrel_shifter_mux:shift1[10].mux0.out
+
+
+|floating_point_adder|barrel_right_shifter:mantissa_right_shifter|barrel_shifter_mux:shift8[0].mux3
+a => out.DATAA
+b => out.DATAB
+sel => out.OUTPUTSELECT
+out <= out.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|floating_point_adder|barrel_right_shifter:mantissa_right_shifter|barrel_shifter_mux:shift8[1].mux3
+a => out.DATAA
+b => out.DATAB
+sel => out.OUTPUTSELECT
+out <= out.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|floating_point_adder|barrel_right_shifter:mantissa_right_shifter|barrel_shifter_mux:shift8[2].mux3
+a => out.DATAA
+b => out.DATAB
+sel => out.OUTPUTSELECT
+out <= out.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|floating_point_adder|barrel_right_shifter:mantissa_right_shifter|barrel_shifter_mux:shift8[3].mux3
+a => out.DATAA
+b => out.DATAB
+sel => out.OUTPUTSELECT
+out <= out.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|floating_point_adder|barrel_right_shifter:mantissa_right_shifter|barrel_shifter_mux:shift8[4].mux3
+a => out.DATAA
+b => out.DATAB
+sel => out.OUTPUTSELECT
+out <= out.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|floating_point_adder|barrel_right_shifter:mantissa_right_shifter|barrel_shifter_mux:shift8[5].mux3
+a => out.DATAA
+b => out.DATAB
+sel => out.OUTPUTSELECT
+out <= out.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|floating_point_adder|barrel_right_shifter:mantissa_right_shifter|barrel_shifter_mux:shift8[6].mux3
+a => out.DATAA
+b => out.DATAB
+sel => out.OUTPUTSELECT
+out <= out.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|floating_point_adder|barrel_right_shifter:mantissa_right_shifter|barrel_shifter_mux:shift8[7].mux3
+a => out.DATAA
+b => out.DATAB
+sel => out.OUTPUTSELECT
+out <= out.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|floating_point_adder|barrel_right_shifter:mantissa_right_shifter|barrel_shifter_mux:shift8[8].mux3
+a => out.DATAA
+b => out.DATAB
+sel => out.OUTPUTSELECT
+out <= out.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|floating_point_adder|barrel_right_shifter:mantissa_right_shifter|barrel_shifter_mux:shift8[9].mux3
+a => out.DATAA
+b => out.DATAB
+sel => out.OUTPUTSELECT
+out <= out.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|floating_point_adder|barrel_right_shifter:mantissa_right_shifter|barrel_shifter_mux:shift8[10].mux3
+a => out.DATAA
+b => out.DATAB
+sel => out.OUTPUTSELECT
+out <= out.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|floating_point_adder|barrel_right_shifter:mantissa_right_shifter|barrel_shifter_mux:shift4[0].mux2
+a => out.DATAA
+b => out.DATAB
+sel => out.OUTPUTSELECT
+out <= out.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|floating_point_adder|barrel_right_shifter:mantissa_right_shifter|barrel_shifter_mux:shift4[1].mux2
+a => out.DATAA
+b => out.DATAB
+sel => out.OUTPUTSELECT
+out <= out.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|floating_point_adder|barrel_right_shifter:mantissa_right_shifter|barrel_shifter_mux:shift4[2].mux2
+a => out.DATAA
+b => out.DATAB
+sel => out.OUTPUTSELECT
+out <= out.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|floating_point_adder|barrel_right_shifter:mantissa_right_shifter|barrel_shifter_mux:shift4[3].mux2
+a => out.DATAA
+b => out.DATAB
+sel => out.OUTPUTSELECT
+out <= out.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|floating_point_adder|barrel_right_shifter:mantissa_right_shifter|barrel_shifter_mux:shift4[4].mux2
+a => out.DATAA
+b => out.DATAB
+sel => out.OUTPUTSELECT
+out <= out.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|floating_point_adder|barrel_right_shifter:mantissa_right_shifter|barrel_shifter_mux:shift4[5].mux2
+a => out.DATAA
+b => out.DATAB
+sel => out.OUTPUTSELECT
+out <= out.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|floating_point_adder|barrel_right_shifter:mantissa_right_shifter|barrel_shifter_mux:shift4[6].mux2
+a => out.DATAA
+b => out.DATAB
+sel => out.OUTPUTSELECT
+out <= out.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|floating_point_adder|barrel_right_shifter:mantissa_right_shifter|barrel_shifter_mux:shift4[7].mux2
+a => out.DATAA
+b => out.DATAB
+sel => out.OUTPUTSELECT
+out <= out.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|floating_point_adder|barrel_right_shifter:mantissa_right_shifter|barrel_shifter_mux:shift4[8].mux2
+a => out.DATAA
+b => out.DATAB
+sel => out.OUTPUTSELECT
+out <= out.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|floating_point_adder|barrel_right_shifter:mantissa_right_shifter|barrel_shifter_mux:shift4[9].mux2
+a => out.DATAA
+b => out.DATAB
+sel => out.OUTPUTSELECT
+out <= out.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|floating_point_adder|barrel_right_shifter:mantissa_right_shifter|barrel_shifter_mux:shift4[10].mux2
+a => out.DATAA
+b => out.DATAB
+sel => out.OUTPUTSELECT
+out <= out.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|floating_point_adder|barrel_right_shifter:mantissa_right_shifter|barrel_shifter_mux:shift2[0].mux1
+a => out.DATAA
+b => out.DATAB
+sel => out.OUTPUTSELECT
+out <= out.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|floating_point_adder|barrel_right_shifter:mantissa_right_shifter|barrel_shifter_mux:shift2[1].mux1
+a => out.DATAA
+b => out.DATAB
+sel => out.OUTPUTSELECT
+out <= out.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|floating_point_adder|barrel_right_shifter:mantissa_right_shifter|barrel_shifter_mux:shift2[2].mux1
+a => out.DATAA
+b => out.DATAB
+sel => out.OUTPUTSELECT
+out <= out.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|floating_point_adder|barrel_right_shifter:mantissa_right_shifter|barrel_shifter_mux:shift2[3].mux1
+a => out.DATAA
+b => out.DATAB
+sel => out.OUTPUTSELECT
+out <= out.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|floating_point_adder|barrel_right_shifter:mantissa_right_shifter|barrel_shifter_mux:shift2[4].mux1
+a => out.DATAA
+b => out.DATAB
+sel => out.OUTPUTSELECT
+out <= out.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|floating_point_adder|barrel_right_shifter:mantissa_right_shifter|barrel_shifter_mux:shift2[5].mux1
+a => out.DATAA
+b => out.DATAB
+sel => out.OUTPUTSELECT
+out <= out.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|floating_point_adder|barrel_right_shifter:mantissa_right_shifter|barrel_shifter_mux:shift2[6].mux1
+a => out.DATAA
+b => out.DATAB
+sel => out.OUTPUTSELECT
+out <= out.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|floating_point_adder|barrel_right_shifter:mantissa_right_shifter|barrel_shifter_mux:shift2[7].mux1
+a => out.DATAA
+b => out.DATAB
+sel => out.OUTPUTSELECT
+out <= out.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|floating_point_adder|barrel_right_shifter:mantissa_right_shifter|barrel_shifter_mux:shift2[8].mux1
+a => out.DATAA
+b => out.DATAB
+sel => out.OUTPUTSELECT
+out <= out.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|floating_point_adder|barrel_right_shifter:mantissa_right_shifter|barrel_shifter_mux:shift2[9].mux1
+a => out.DATAA
+b => out.DATAB
+sel => out.OUTPUTSELECT
+out <= out.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|floating_point_adder|barrel_right_shifter:mantissa_right_shifter|barrel_shifter_mux:shift2[10].mux1
+a => out.DATAA
+b => out.DATAB
+sel => out.OUTPUTSELECT
+out <= out.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|floating_point_adder|barrel_right_shifter:mantissa_right_shifter|barrel_shifter_mux:shift1[0].mux0
+a => out.DATAA
+b => out.DATAB
+sel => out.OUTPUTSELECT
+out <= out.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|floating_point_adder|barrel_right_shifter:mantissa_right_shifter|barrel_shifter_mux:shift1[1].mux0
+a => out.DATAA
+b => out.DATAB
+sel => out.OUTPUTSELECT
+out <= out.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|floating_point_adder|barrel_right_shifter:mantissa_right_shifter|barrel_shifter_mux:shift1[2].mux0
+a => out.DATAA
+b => out.DATAB
+sel => out.OUTPUTSELECT
+out <= out.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|floating_point_adder|barrel_right_shifter:mantissa_right_shifter|barrel_shifter_mux:shift1[3].mux0
+a => out.DATAA
+b => out.DATAB
+sel => out.OUTPUTSELECT
+out <= out.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|floating_point_adder|barrel_right_shifter:mantissa_right_shifter|barrel_shifter_mux:shift1[4].mux0
+a => out.DATAA
+b => out.DATAB
+sel => out.OUTPUTSELECT
+out <= out.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|floating_point_adder|barrel_right_shifter:mantissa_right_shifter|barrel_shifter_mux:shift1[5].mux0
+a => out.DATAA
+b => out.DATAB
+sel => out.OUTPUTSELECT
+out <= out.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|floating_point_adder|barrel_right_shifter:mantissa_right_shifter|barrel_shifter_mux:shift1[6].mux0
+a => out.DATAA
+b => out.DATAB
+sel => out.OUTPUTSELECT
+out <= out.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|floating_point_adder|barrel_right_shifter:mantissa_right_shifter|barrel_shifter_mux:shift1[7].mux0
+a => out.DATAA
+b => out.DATAB
+sel => out.OUTPUTSELECT
+out <= out.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|floating_point_adder|barrel_right_shifter:mantissa_right_shifter|barrel_shifter_mux:shift1[8].mux0
+a => out.DATAA
+b => out.DATAB
+sel => out.OUTPUTSELECT
+out <= out.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|floating_point_adder|barrel_right_shifter:mantissa_right_shifter|barrel_shifter_mux:shift1[9].mux0
+a => out.DATAA
+b => out.DATAB
+sel => out.OUTPUTSELECT
+out <= out.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|floating_point_adder|barrel_right_shifter:mantissa_right_shifter|barrel_shifter_mux:shift1[10].mux0
+a => out.DATAA
+b => out.DATAB
+sel => out.OUTPUTSELECT
+out <= out.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|floating_point_adder|exponent_inc_mux:exponent_inc_mux_inst
+ea[0] => out.DATAB
+ea[1] => out.DATAB
+ea[2] => out.DATAB
+ea[3] => out.DATAB
+ea[4] => out.DATAB
+eb[0] => out.DATAA
+eb[1] => out.DATAA
+eb[2] => out.DATAA
+eb[3] => out.DATAA
+eb[4] => out.DATAA
+cin => out.OUTPUTSELECT
+cin => out.OUTPUTSELECT
+cin => out.OUTPUTSELECT
+cin => out.OUTPUTSELECT
+cin => out.OUTPUTSELECT
+out[0] <= out.DB_MAX_OUTPUT_PORT_TYPE
+out[1] <= out.DB_MAX_OUTPUT_PORT_TYPE
+out[2] <= out.DB_MAX_OUTPUT_PORT_TYPE
+out[3] <= out.DB_MAX_OUTPUT_PORT_TYPE
+out[4] <= out.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|floating_point_adder|RCA:RCA_inst
+A[0] => A[0].IN1
+A[1] => A[1].IN1
+A[2] => A[2].IN1
+A[3] => A[3].IN1
+A[4] => A[4].IN1
+A[5] => A[5].IN1
+A[6] => A[6].IN1
+A[7] => A[7].IN1
+A[8] => A[8].IN1
+A[9] => A[9].IN1
+A[10] => A[10].IN1
+B[0] => comb.IN0
+B[1] => comb.IN0
+B[2] => comb.IN0
+B[3] => comb.IN0
+B[4] => comb.IN0
+B[5] => comb.IN0
+B[6] => comb.IN0
+B[7] => comb.IN0
+B[8] => comb.IN0
+B[9] => comb.IN0
+B[10] => comb.IN0
+Cin => C[0].IN1
+Cout <= fullAdder:FullAdder[10].fullAdder_inst.couti
+Sum[0] <= fullAdder:FullAdder[0].fullAdder_inst.si
+Sum[1] <= fullAdder:FullAdder[1].fullAdder_inst.si
+Sum[2] <= fullAdder:FullAdder[2].fullAdder_inst.si
+Sum[3] <= fullAdder:FullAdder[3].fullAdder_inst.si
+Sum[4] <= fullAdder:FullAdder[4].fullAdder_inst.si
+Sum[5] <= fullAdder:FullAdder[5].fullAdder_inst.si
+Sum[6] <= fullAdder:FullAdder[6].fullAdder_inst.si
+Sum[7] <= fullAdder:FullAdder[7].fullAdder_inst.si
+Sum[8] <= fullAdder:FullAdder[8].fullAdder_inst.si
+Sum[9] <= fullAdder:FullAdder[9].fullAdder_inst.si
+Sum[10] <= fullAdder:FullAdder[10].fullAdder_inst.si
+
+
+|floating_point_adder|RCA:RCA_inst|fullAdder:FullAdder[0].fullAdder_inst
+ai => si.IN0
+ai => couti.IN0
+ai => couti.IN0
+bi => si.IN1
+bi => couti.IN1
+bi => couti.IN0
+cini => si.IN1
+cini => couti.IN1
+cini => couti.IN1
+si <= si.DB_MAX_OUTPUT_PORT_TYPE
+couti <= couti.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|floating_point_adder|RCA:RCA_inst|fullAdder:FullAdder[1].fullAdder_inst
+ai => si.IN0
+ai => couti.IN0
+ai => couti.IN0
+bi => si.IN1
+bi => couti.IN1
+bi => couti.IN0
+cini => si.IN1
+cini => couti.IN1
+cini => couti.IN1
+si <= si.DB_MAX_OUTPUT_PORT_TYPE
+couti <= couti.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|floating_point_adder|RCA:RCA_inst|fullAdder:FullAdder[2].fullAdder_inst
+ai => si.IN0
+ai => couti.IN0
+ai => couti.IN0
+bi => si.IN1
+bi => couti.IN1
+bi => couti.IN0
+cini => si.IN1
+cini => couti.IN1
+cini => couti.IN1
+si <= si.DB_MAX_OUTPUT_PORT_TYPE
+couti <= couti.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|floating_point_adder|RCA:RCA_inst|fullAdder:FullAdder[3].fullAdder_inst
+ai => si.IN0
+ai => couti.IN0
+ai => couti.IN0
+bi => si.IN1
+bi => couti.IN1
+bi => couti.IN0
+cini => si.IN1
+cini => couti.IN1
+cini => couti.IN1
+si <= si.DB_MAX_OUTPUT_PORT_TYPE
+couti <= couti.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|floating_point_adder|RCA:RCA_inst|fullAdder:FullAdder[4].fullAdder_inst
+ai => si.IN0
+ai => couti.IN0
+ai => couti.IN0
+bi => si.IN1
+bi => couti.IN1
+bi => couti.IN0
+cini => si.IN1
+cini => couti.IN1
+cini => couti.IN1
+si <= si.DB_MAX_OUTPUT_PORT_TYPE
+couti <= couti.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|floating_point_adder|RCA:RCA_inst|fullAdder:FullAdder[5].fullAdder_inst
+ai => si.IN0
+ai => couti.IN0
+ai => couti.IN0
+bi => si.IN1
+bi => couti.IN1
+bi => couti.IN0
+cini => si.IN1
+cini => couti.IN1
+cini => couti.IN1
+si <= si.DB_MAX_OUTPUT_PORT_TYPE
+couti <= couti.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|floating_point_adder|RCA:RCA_inst|fullAdder:FullAdder[6].fullAdder_inst
+ai => si.IN0
+ai => couti.IN0
+ai => couti.IN0
+bi => si.IN1
+bi => couti.IN1
+bi => couti.IN0
+cini => si.IN1
+cini => couti.IN1
+cini => couti.IN1
+si <= si.DB_MAX_OUTPUT_PORT_TYPE
+couti <= couti.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|floating_point_adder|RCA:RCA_inst|fullAdder:FullAdder[7].fullAdder_inst
+ai => si.IN0
+ai => couti.IN0
+ai => couti.IN0
+bi => si.IN1
+bi => couti.IN1
+bi => couti.IN0
+cini => si.IN1
+cini => couti.IN1
+cini => couti.IN1
+si <= si.DB_MAX_OUTPUT_PORT_TYPE
+couti <= couti.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|floating_point_adder|RCA:RCA_inst|fullAdder:FullAdder[8].fullAdder_inst
+ai => si.IN0
+ai => couti.IN0
+ai => couti.IN0
+bi => si.IN1
+bi => couti.IN1
+bi => couti.IN0
+cini => si.IN1
+cini => couti.IN1
+cini => couti.IN1
+si <= si.DB_MAX_OUTPUT_PORT_TYPE
+couti <= couti.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|floating_point_adder|RCA:RCA_inst|fullAdder:FullAdder[9].fullAdder_inst
+ai => si.IN0
+ai => couti.IN0
+ai => couti.IN0
+bi => si.IN1
+bi => couti.IN1
+bi => couti.IN0
+cini => si.IN1
+cini => couti.IN1
+cini => couti.IN1
+si <= si.DB_MAX_OUTPUT_PORT_TYPE
+couti <= couti.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|floating_point_adder|RCA:RCA_inst|fullAdder:FullAdder[10].fullAdder_inst
+ai => si.IN0
+ai => couti.IN0
+ai => couti.IN0
+bi => si.IN1
+bi => couti.IN1
+bi => couti.IN0
+cini => si.IN1
+cini => couti.IN1
+cini => couti.IN1
+si <= si.DB_MAX_OUTPUT_PORT_TYPE
+couti <= couti.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|floating_point_adder|exponentIncrementor:exponentIncrementor_inst
+select => w[0].IN1
+E[0] => E[0].IN1
+E[1] => E[1].IN1
+E[2] => E[2].IN1
+E[3] => E[3].IN1
+E[4] => E[4].IN1
+out[0] <= halfADDER:halfADDER_inst.s
+out[1] <= fullAdder:name[1].fullAdder_inst.si
+out[2] <= fullAdder:name[2].fullAdder_inst.si
+out[3] <= fullAdder:name[3].fullAdder_inst.si
+out[4] <= fullAdder:name[4].fullAdder_inst.si
+
+
+|floating_point_adder|exponentIncrementor:exponentIncrementor_inst|halfADDER:halfADDER_inst
+s <= comb.DB_MAX_OUTPUT_PORT_TYPE
+cout <= comb.DB_MAX_OUTPUT_PORT_TYPE
+a => comb.IN0
+a => comb.IN0
+b => comb.IN1
+b => comb.IN1
+
+
+|floating_point_adder|exponentIncrementor:exponentIncrementor_inst|fullAdder:name[1].fullAdder_inst
+ai => si.IN0
+ai => couti.IN0
+ai => couti.IN0
+bi => si.IN1
+bi => couti.IN1
+bi => couti.IN0
+cini => si.IN1
+cini => couti.IN1
+cini => couti.IN1
+si <= si.DB_MAX_OUTPUT_PORT_TYPE
+couti <= couti.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|floating_point_adder|exponentIncrementor:exponentIncrementor_inst|fullAdder:name[2].fullAdder_inst
+ai => si.IN0
+ai => couti.IN0
+ai => couti.IN0
+bi => si.IN1
+bi => couti.IN1
+bi => couti.IN0
+cini => si.IN1
+cini => couti.IN1
+cini => couti.IN1
+si <= si.DB_MAX_OUTPUT_PORT_TYPE
+couti <= couti.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|floating_point_adder|exponentIncrementor:exponentIncrementor_inst|fullAdder:name[3].fullAdder_inst
+ai => si.IN0
+ai => couti.IN0
+ai => couti.IN0
+bi => si.IN1
+bi => couti.IN1
+bi => couti.IN0
+cini => si.IN1
+cini => couti.IN1
+cini => couti.IN1
+si <= si.DB_MAX_OUTPUT_PORT_TYPE
+couti <= couti.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|floating_point_adder|exponentIncrementor:exponentIncrementor_inst|fullAdder:name[4].fullAdder_inst
+ai => si.IN0
+ai => couti.IN0
+ai => couti.IN0
+bi => si.IN1
+bi => couti.IN1
+bi => couti.IN0
+cini => si.IN1
+cini => couti.IN1
+cini => couti.IN1
+si <= si.DB_MAX_OUTPUT_PORT_TYPE
+couti <= couti.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|floating_point_adder|mantissa_normalizer:mantissa_normalizer_inst
+a[0] => out.DATAA
+a[1] => out.DATAA
+a[1] => out.DATAB
+a[2] => out.DATAA
+a[2] => out.DATAB
+a[3] => out.DATAA
+a[3] => out.DATAB
+a[4] => out.DATAA
+a[4] => out.DATAB
+a[5] => out.DATAA
+a[5] => out.DATAB
+a[6] => out.DATAA
+a[6] => out.DATAB
+a[7] => out.DATAA
+a[7] => out.DATAB
+a[8] => out.DATAA
+a[8] => out.DATAB
+a[9] => out.DATAA
+a[9] => out.DATAB
+a[10] => out.DATAB
+cin => out.OUTPUTSELECT
+cin => out.OUTPUTSELECT
+cin => out.OUTPUTSELECT
+cin => out.OUTPUTSELECT
+cin => out.OUTPUTSELECT
+cin => out.OUTPUTSELECT
+cin => out.OUTPUTSELECT
+cin => out.OUTPUTSELECT
+cin => out.OUTPUTSELECT
+cin => out.OUTPUTSELECT
+out[0] <= out.DB_MAX_OUTPUT_PORT_TYPE
+out[1] <= out.DB_MAX_OUTPUT_PORT_TYPE
+out[2] <= out.DB_MAX_OUTPUT_PORT_TYPE
+out[3] <= out.DB_MAX_OUTPUT_PORT_TYPE
+out[4] <= out.DB_MAX_OUTPUT_PORT_TYPE
+out[5] <= out.DB_MAX_OUTPUT_PORT_TYPE
+out[6] <= out.DB_MAX_OUTPUT_PORT_TYPE
+out[7] <= out.DB_MAX_OUTPUT_PORT_TYPE
+out[8] <= out.DB_MAX_OUTPUT_PORT_TYPE
+out[9] <= out.DB_MAX_OUTPUT_PORT_TYPE
+
+

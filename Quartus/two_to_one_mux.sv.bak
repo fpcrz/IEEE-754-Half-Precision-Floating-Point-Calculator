@@ -1,0 +1,15 @@
+module two_to_one_mux
+(
+	input logic [4:0] a,b,
+	input logic carry,
+	output logic [4:0] out
+);
+
+if(carry)begin
+	out = a;
+end
+else begin
+	out = b;
+end
+
+endmodule

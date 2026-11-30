@@ -1,0 +1,7 @@
+module exponent_inc_mux
+(
+	input logic [4:0] ea, eb,
+	input logic cin,
+	output logic out
+);
+endmodule

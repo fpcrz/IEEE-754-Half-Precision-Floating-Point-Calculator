@@ -1,0 +1,7 @@
+module mantissa_shifter_mux
+(
+	input logic [9:0] ma,mb,
+	output logic [10:0] out
+);
+
+endmodule
