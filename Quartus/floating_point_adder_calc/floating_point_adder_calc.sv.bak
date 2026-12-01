@@ -1,8 +1,0 @@
-module floating_point_adder_calc
-(
-	input logic [15:0] a,b,
-	output logic [15:0] result
-);
-
-
-endmodule
