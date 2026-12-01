@@ -1,0 +1,15 @@
+2 9 fullAdder 4 fast 101 C:/Users/Fredy/Documents/CSE3341/cse-3341-fall-2026-term-project-floating-point-adder-fpcrz10/tb/work 0 0 0 0 28 0
+2 3 RCA 4 fast 101 C:/Users/Fredy/Documents/CSE3341/cse-3341-fall-2026-term-project-floating-point-adder-fpcrz10/tb/work 0 0 0 0 180 0
+2 9 halfADDER 4 fast 101 C:/Users/Fredy/Documents/CSE3341/cse-3341-fall-2026-term-project-floating-point-adder-fpcrz10/tb/work 0 0 0 0 16 0
+2 7 twoSIGN 4 fast 101 C:/Users/Fredy/Documents/CSE3341/cse-3341-fall-2026-term-project-floating-point-adder-fpcrz10/tb/work 0 0 0 0 205 0
+2 14 two_to_one_mux 4 fast 101 C:/Users/Fredy/Documents/CSE3341/cse-3341-fall-2026-term-project-floating-point-adder-fpcrz10/tb/work 0 0 0 0 22 0
+2 27 modular_exponent_subtractor 4 fast 101 C:/Users/Fredy/Documents/CSE3341/cse-3341-fall-2026-term-project-floating-point-adder-fpcrz10/tb/work 0 0 0 0 27 0
+2 20 mantissa_shifter_mux 4 fast 101 C:/Users/Fredy/Documents/CSE3341/cse-3341-fall-2026-term-project-floating-point-adder-fpcrz10/tb/work 0 0 0 0 22 0
+2 18 barrel_shifter_mux 4 fast 101 C:/Users/Fredy/Documents/CSE3341/cse-3341-fall-2026-term-project-floating-point-adder-fpcrz10/tb/work 0 0 0 0 22 0
+2 20 barrel_right_shifter 4 fast 101 C:/Users/Fredy/Documents/CSE3341/cse-3341-fall-2026-term-project-floating-point-adder-fpcrz10/tb/work 0 0 131072 0 1142 0
+2 16 exponent_inc_mux 4 fast 101 C:/Users/Fredy/Documents/CSE3341/cse-3341-fall-2026-term-project-floating-point-adder-fpcrz10/tb/work 0 0 0 0 22 0
+2 3 RCA 7 fast__1 101 C:/Users/Fredy/Documents/CSE3341/cse-3341-fall-2026-term-project-floating-point-adder-fpcrz10/tb/work 0 0 0 0 330 0
+2 19 exponentIncrementor 4 fast 101 C:/Users/Fredy/Documents/CSE3341/cse-3341-fall-2026-term-project-floating-point-adder-fpcrz10/tb/work 0 0 0 0 83 0
+2 19 mantissa_normalizer 4 fast 101 C:/Users/Fredy/Documents/CSE3341/cse-3341-fall-2026-term-project-floating-point-adder-fpcrz10/tb/work 0 0 0 0 25 0
+1 20 floating_point_adder 4 fast 101 C:/Users/Fredy/Documents/CSE3341/cse-3341-fall-2026-term-project-floating-point-adder-fpcrz10/tb/work 0 0 0 0 61 0
+1 23 floating_point_adder_tb 4 fast 101 C:/Users/Fredy/Documents/CSE3341/cse-3341-fall-2026-term-project-floating-point-adder-fpcrz10/tb/work 0 0 0 0 143 0

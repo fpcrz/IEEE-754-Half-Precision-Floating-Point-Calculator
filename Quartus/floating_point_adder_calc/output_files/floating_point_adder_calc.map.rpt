@@ -1,5 +1,5 @@
 Analysis & Synthesis report for floating_point_adder_calc
-Mon Nov 30 14:01:04 2026
+Mon Nov 30 16:58:34 2026
 Quartus Prime Version 25.1std.0 Build 1129 10/21/2025 SC Lite Edition
 
 
@@ -83,13 +83,13 @@ on the Quartus Prime software download page.
 +--------------------------------------------------------------------------------------+
 ; Analysis & Synthesis Summary                                                         ;
 +------------------------------------+-------------------------------------------------+
-; Analysis & Synthesis Status        ; Successful - Mon Nov 30 14:01:04 2026           ;
+; Analysis & Synthesis Status        ; Successful - Mon Nov 30 16:58:34 2026           ;
 ; Quartus Prime Version              ; 25.1std.0 Build 1129 10/21/2025 SC Lite Edition ;
 ; Revision Name                      ; floating_point_adder_calc                       ;
 ; Top-level Entity Name              ; floating_point_adder_calc                       ;
 ; Family                             ; MAX 10                                          ;
-; Total logic elements               ; 329                                             ;
-;     Total combinational functions  ; 267                                             ;
+; Total logic elements               ; 337                                             ;
+;     Total combinational functions  ; 275                                             ;
 ;     Dedicated logic registers      ; 143                                             ;
 ; Total registers                    ; 143                                             ;
 ; Total pins                         ; 24                                              ;
@@ -247,16 +247,16 @@ on the Quartus Prime software download page.
 +---------------------------------------------+-------------+
 ; Resource                                    ; Usage       ;
 +---------------------------------------------+-------------+
-; Estimated Total logic elements              ; 329         ;
+; Estimated Total logic elements              ; 337         ;
 ;                                             ;             ;
-; Total combinational functions               ; 267         ;
+; Total combinational functions               ; 275         ;
 ; Logic element usage by number of LUT inputs ;             ;
-;     -- 4 input functions                    ; 126         ;
-;     -- 3 input functions                    ; 67          ;
-;     -- <=2 input functions                  ; 74          ;
+;     -- 4 input functions                    ; 132         ;
+;     -- 3 input functions                    ; 68          ;
+;     -- <=2 input functions                  ; 75          ;
 ;                                             ;             ;
 ; Logic elements by mode                      ;             ;
-;     -- normal mode                          ; 220         ;
+;     -- normal mode                          ; 228         ;
 ;     -- arithmetic mode                      ; 47          ;
 ;                                             ;             ;
 ; Total registers                             ; 143         ;
@@ -269,8 +269,8 @@ on the Quartus Prime software download page.
 ;                                             ;             ;
 ; Maximum fan-out node                        ; clock~input ;
 ; Maximum fan-out                             ; 115         ;
-; Total fan-out                               ; 1290        ;
-; Average fan-out                             ; 2.82        ;
+; Total fan-out                               ; 1323        ;
+; Average fan-out                             ; 2.84        ;
 +---------------------------------------------+-------------+
 
 
@@ -279,8 +279,8 @@ on the Quartus Prime software download page.
 +----------------------------------------------------------------------+---------------------+---------------------------+-------------+------------+--------------+---------+-----------+------+--------------+------------+--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+-----------------------------+--------------+
 ; Compilation Hierarchy Node                                           ; Combinational ALUTs ; Dedicated Logic Registers ; Memory Bits ; UFM Blocks ; DSP Elements ; DSP 9x9 ; DSP 18x18 ; Pins ; Virtual Pins ; ADC blocks ; Full Hierarchy Name                                                                                                                                                                              ; Entity Name                 ; Library Name ;
 +----------------------------------------------------------------------+---------------------+---------------------------+-------------+------------+--------------+---------+-----------+------+--------------+------------+--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+-----------------------------+--------------+
-; |floating_point_adder_calc                                           ; 267 (0)             ; 143 (0)                   ; 0           ; 0          ; 0            ; 0       ; 0         ; 24   ; 0            ; 0          ; |floating_point_adder_calc                                                                                                                                                                       ; floating_point_adder_calc   ; work         ;
-;    |floating_point_adder:floating_point_adder_inst|                  ; 95 (0)              ; 0 (0)                     ; 0           ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 0          ; |floating_point_adder_calc|floating_point_adder:floating_point_adder_inst                                                                                                                        ; floating_point_adder        ; work         ;
+; |floating_point_adder_calc                                           ; 275 (0)             ; 143 (0)                   ; 0           ; 0          ; 0            ; 0       ; 0         ; 24   ; 0            ; 0          ; |floating_point_adder_calc                                                                                                                                                                       ; floating_point_adder_calc   ; work         ;
+;    |floating_point_adder:floating_point_adder_inst|                  ; 94 (0)              ; 0 (0)                     ; 0           ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 0          ; |floating_point_adder_calc|floating_point_adder:floating_point_adder_inst                                                                                                                        ; floating_point_adder        ; work         ;
 ;       |RCA:RCA_inst|                                                 ; 22 (0)              ; 0 (0)                     ; 0           ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 0          ; |floating_point_adder_calc|floating_point_adder:floating_point_adder_inst|RCA:RCA_inst                                                                                                           ; RCA                         ; work         ;
 ;          |fullAdder:FullAdder[0].fullAdder_inst|                     ; 1 (1)               ; 0 (0)                     ; 0           ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 0          ; |floating_point_adder_calc|floating_point_adder:floating_point_adder_inst|RCA:RCA_inst|fullAdder:FullAdder[0].fullAdder_inst                                                                     ; fullAdder                   ; work         ;
 ;          |fullAdder:FullAdder[10].fullAdder_inst|                    ; 2 (2)               ; 0 (0)                     ; 0           ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 0          ; |floating_point_adder_calc|floating_point_adder:floating_point_adder_inst|RCA:RCA_inst|fullAdder:FullAdder[10].fullAdder_inst                                                                    ; fullAdder                   ; work         ;
@@ -293,11 +293,12 @@ on the Quartus Prime software download page.
 ;          |fullAdder:FullAdder[7].fullAdder_inst|                     ; 2 (2)               ; 0 (0)                     ; 0           ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 0          ; |floating_point_adder_calc|floating_point_adder:floating_point_adder_inst|RCA:RCA_inst|fullAdder:FullAdder[7].fullAdder_inst                                                                     ; fullAdder                   ; work         ;
 ;          |fullAdder:FullAdder[8].fullAdder_inst|                     ; 2 (2)               ; 0 (0)                     ; 0           ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 0          ; |floating_point_adder_calc|floating_point_adder:floating_point_adder_inst|RCA:RCA_inst|fullAdder:FullAdder[8].fullAdder_inst                                                                     ; fullAdder                   ; work         ;
 ;          |fullAdder:FullAdder[9].fullAdder_inst|                     ; 1 (1)               ; 0 (0)                     ; 0           ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 0          ; |floating_point_adder_calc|floating_point_adder:floating_point_adder_inst|RCA:RCA_inst|fullAdder:FullAdder[9].fullAdder_inst                                                                     ; fullAdder                   ; work         ;
-;       |barrel_right_shifter:mantissa_right_shifter|                  ; 40 (0)              ; 0 (0)                     ; 0           ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 0          ; |floating_point_adder_calc|floating_point_adder:floating_point_adder_inst|barrel_right_shifter:mantissa_right_shifter                                                                            ; barrel_right_shifter        ; work         ;
+;       |barrel_right_shifter:mantissa_right_shifter|                  ; 41 (0)              ; 0 (0)                     ; 0           ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 0          ; |floating_point_adder_calc|floating_point_adder:floating_point_adder_inst|barrel_right_shifter:mantissa_right_shifter                                                                            ; barrel_right_shifter        ; work         ;
 ;          |barrel_shifter_mux:shift1[0].mux0|                         ; 5 (5)               ; 0 (0)                     ; 0           ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 0          ; |floating_point_adder_calc|floating_point_adder:floating_point_adder_inst|barrel_right_shifter:mantissa_right_shifter|barrel_shifter_mux:shift1[0].mux0                                          ; barrel_shifter_mux          ; work         ;
 ;          |barrel_shifter_mux:shift1[10].mux0|                        ; 1 (1)               ; 0 (0)                     ; 0           ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 0          ; |floating_point_adder_calc|floating_point_adder:floating_point_adder_inst|barrel_right_shifter:mantissa_right_shifter|barrel_shifter_mux:shift1[10].mux0                                         ; barrel_shifter_mux          ; work         ;
 ;          |barrel_shifter_mux:shift1[1].mux0|                         ; 1 (1)               ; 0 (0)                     ; 0           ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 0          ; |floating_point_adder_calc|floating_point_adder:floating_point_adder_inst|barrel_right_shifter:mantissa_right_shifter|barrel_shifter_mux:shift1[1].mux0                                          ; barrel_shifter_mux          ; work         ;
 ;          |barrel_shifter_mux:shift1[2].mux0|                         ; 2 (2)               ; 0 (0)                     ; 0           ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 0          ; |floating_point_adder_calc|floating_point_adder:floating_point_adder_inst|barrel_right_shifter:mantissa_right_shifter|barrel_shifter_mux:shift1[2].mux0                                          ; barrel_shifter_mux          ; work         ;
+;          |barrel_shifter_mux:shift1[3].mux0|                         ; 1 (1)               ; 0 (0)                     ; 0           ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 0          ; |floating_point_adder_calc|floating_point_adder:floating_point_adder_inst|barrel_right_shifter:mantissa_right_shifter|barrel_shifter_mux:shift1[3].mux0                                          ; barrel_shifter_mux          ; work         ;
 ;          |barrel_shifter_mux:shift1[4].mux0|                         ; 1 (1)               ; 0 (0)                     ; 0           ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 0          ; |floating_point_adder_calc|floating_point_adder:floating_point_adder_inst|barrel_right_shifter:mantissa_right_shifter|barrel_shifter_mux:shift1[4].mux0                                          ; barrel_shifter_mux          ; work         ;
 ;          |barrel_shifter_mux:shift1[5].mux0|                         ; 1 (1)               ; 0 (0)                     ; 0           ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 0          ; |floating_point_adder_calc|floating_point_adder:floating_point_adder_inst|barrel_right_shifter:mantissa_right_shifter|barrel_shifter_mux:shift1[5].mux0                                          ; barrel_shifter_mux          ; work         ;
 ;          |barrel_shifter_mux:shift1[6].mux0|                         ; 1 (1)               ; 0 (0)                     ; 0           ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 0          ; |floating_point_adder_calc|floating_point_adder:floating_point_adder_inst|barrel_right_shifter:mantissa_right_shifter|barrel_shifter_mux:shift1[6].mux0                                          ; barrel_shifter_mux          ; work         ;
@@ -317,10 +318,10 @@ on the Quartus Prime software download page.
 ;          |barrel_shifter_mux:shift8[5].mux3|                         ; 1 (1)               ; 0 (0)                     ; 0           ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 0          ; |floating_point_adder_calc|floating_point_adder:floating_point_adder_inst|barrel_right_shifter:mantissa_right_shifter|barrel_shifter_mux:shift8[5].mux3                                          ; barrel_shifter_mux          ; work         ;
 ;          |barrel_shifter_mux:shift8[6].mux3|                         ; 1 (1)               ; 0 (0)                     ; 0           ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 0          ; |floating_point_adder_calc|floating_point_adder:floating_point_adder_inst|barrel_right_shifter:mantissa_right_shifter|barrel_shifter_mux:shift8[6].mux3                                          ; barrel_shifter_mux          ; work         ;
 ;          |barrel_shifter_mux:shift8[7].mux3|                         ; 1 (1)               ; 0 (0)                     ; 0           ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 0          ; |floating_point_adder_calc|floating_point_adder:floating_point_adder_inst|barrel_right_shifter:mantissa_right_shifter|barrel_shifter_mux:shift8[7].mux3                                          ; barrel_shifter_mux          ; work         ;
-;       |exponentIncrementor:exponentIncrementor_inst|                 ; 2 (0)               ; 0 (0)                     ; 0           ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 0          ; |floating_point_adder_calc|floating_point_adder:floating_point_adder_inst|exponentIncrementor:exponentIncrementor_inst                                                                           ; exponentIncrementor         ; work         ;
-;          |fullAdder:name[2].fullAdder_inst|                          ; 2 (2)               ; 0 (0)                     ; 0           ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 0          ; |floating_point_adder_calc|floating_point_adder:floating_point_adder_inst|exponentIncrementor:exponentIncrementor_inst|fullAdder:name[2].fullAdder_inst                                          ; fullAdder                   ; work         ;
+;       |exponentIncrementor:exponentIncrementor_inst|                 ; 1 (0)               ; 0 (0)                     ; 0           ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 0          ; |floating_point_adder_calc|floating_point_adder:floating_point_adder_inst|exponentIncrementor:exponentIncrementor_inst                                                                           ; exponentIncrementor         ; work         ;
+;          |fullAdder:name[2].fullAdder_inst|                          ; 1 (1)               ; 0 (0)                     ; 0           ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 0          ; |floating_point_adder_calc|floating_point_adder:floating_point_adder_inst|exponentIncrementor:exponentIncrementor_inst|fullAdder:name[2].fullAdder_inst                                          ; fullAdder                   ; work         ;
 ;       |exponent_inc_mux:exponent_inc_mux_inst|                       ; 4 (4)               ; 0 (0)                     ; 0           ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 0          ; |floating_point_adder_calc|floating_point_adder:floating_point_adder_inst|exponent_inc_mux:exponent_inc_mux_inst                                                                                 ; exponent_inc_mux            ; work         ;
-;       |mantissa_shifter_mux:mantissa_adder_mux|                      ; 10 (10)             ; 0 (0)                     ; 0           ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 0          ; |floating_point_adder_calc|floating_point_adder:floating_point_adder_inst|mantissa_shifter_mux:mantissa_adder_mux                                                                                ; mantissa_shifter_mux        ; work         ;
+;       |mantissa_shifter_mux:mantissa_adder_mux|                      ; 9 (9)               ; 0 (0)                     ; 0           ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 0          ; |floating_point_adder_calc|floating_point_adder:floating_point_adder_inst|mantissa_shifter_mux:mantissa_adder_mux                                                                                ; mantissa_shifter_mux        ; work         ;
 ;       |mantissa_shifter_mux:mantissa_shifter_mux_inst|               ; 2 (2)               ; 0 (0)                     ; 0           ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 0          ; |floating_point_adder_calc|floating_point_adder:floating_point_adder_inst|mantissa_shifter_mux:mantissa_shifter_mux_inst                                                                         ; mantissa_shifter_mux        ; work         ;
 ;       |modular_exponent_subtractor:modular_exponent_subtractor_inst| ; 15 (0)              ; 0 (0)                     ; 0           ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 0          ; |floating_point_adder_calc|floating_point_adder:floating_point_adder_inst|modular_exponent_subtractor:modular_exponent_subtractor_inst                                                           ; modular_exponent_subtractor ; work         ;
 ;          |RCA:RCA_inst|                                              ; 10 (0)              ; 0 (0)                     ; 0           ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 0          ; |floating_point_adder_calc|floating_point_adder:floating_point_adder_inst|modular_exponent_subtractor:modular_exponent_subtractor_inst|RCA:RCA_inst                                              ; RCA                         ; work         ;
@@ -338,7 +339,7 @@ on the Quartus Prime software download page.
 ;          |keypad_decoder:keypad_key_decoder|                         ; 33 (33)             ; 0 (0)                     ; 0           ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 0          ; |floating_point_adder_calc|keypad_input:keypad_input_inst|keypad_base:keypad_base|keypad_decoder:keypad_key_decoder                                                                              ; keypad_decoder              ; work         ;
 ;          |keypad_fsm:keypad_fsm|                                     ; 17 (17)             ; 8 (8)                     ; 0           ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 0          ; |floating_point_adder_calc|keypad_input:keypad_input_inst|keypad_base:keypad_base|keypad_fsm:keypad_fsm                                                                                          ; keypad_fsm                  ; work         ;
 ;       |shift_reg:shift_reg|                                          ; 0 (0)               ; 16 (16)                   ; 0           ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 0          ; |floating_point_adder_calc|keypad_input:keypad_input_inst|shift_reg:shift_reg                                                                                                                    ; shift_reg                   ; work         ;
-;    |mux3_to_1:mux3_to_1_inst|                                        ; 33 (33)             ; 48 (48)                   ; 0           ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 0          ; |floating_point_adder_calc|mux3_to_1:mux3_to_1_inst                                                                                                                                              ; mux3_to_1                   ; work         ;
+;    |mux3_to_1:mux3_to_1_inst|                                        ; 42 (42)             ; 48 (48)                   ; 0           ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 0          ; |floating_point_adder_calc|mux3_to_1:mux3_to_1_inst                                                                                                                                              ; mux3_to_1                   ; work         ;
 ;    |muxSevenSeg:muxSevenSeg_inst|                                    ; 37 (0)              ; 38 (0)                    ; 0           ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 0          ; |floating_point_adder_calc|muxSevenSeg:muxSevenSeg_inst                                                                                                                                          ; muxSevenSeg                 ; work         ;
 ;       |Four2One_MUX:Four2One_MUX_inst|                               ; 8 (8)               ; 0 (0)                     ; 0           ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 0          ; |floating_point_adder_calc|muxSevenSeg:muxSevenSeg_inst|Four2One_MUX:Four2One_MUX_inst                                                                                                           ; Four2One_MUX                ; work         ;
 ;       |HEX2Seven:HEX2Seven_inst|                                     ; 7 (7)               ; 0 (0)                     ; 0           ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 0          ; |floating_point_adder_calc|muxSevenSeg:muxSevenSeg_inst|HEX2Seven:HEX2Seven_inst                                                                                                                 ; HEX2Seven                   ; work         ;
@@ -384,8 +385,8 @@ Encoding Type:  One-Hot
 ; Statistic                                    ; Value ;
 +----------------------------------------------+-------+
 ; Total registers                              ; 143   ;
-; Number of registers using Synchronous Clear  ; 1     ;
-; Number of registers using Synchronous Load   ; 6     ;
+; Number of registers using Synchronous Clear  ; 17    ;
+; Number of registers using Synchronous Load   ; 0     ;
 ; Number of registers using Asynchronous Clear ; 54    ;
 ; Number of registers using Asynchronous Load  ; 0     ;
 ; Number of registers using Clock Enable       ; 51    ;
@@ -398,9 +399,9 @@ Encoding Type:  One-Hot
 +--------------------+-----------+---------------+----------------------+------------------------+------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------+
 ; Multiplexer Inputs ; Bus Width ; Baseline Area ; Area if Restructured ; Saving if Restructured ; Registered ; Example Multiplexer Output                                                                                                                                  ;
 +--------------------+-----------+---------------+----------------------+------------------------+------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------+
-; 4:1                ; 5 bits    ; 10 LEs        ; 10 LEs               ; 0 LEs                  ; Yes        ; |floating_point_adder_calc|mux3_to_1:mux3_to_1_inst|displayNum[13]                                                                                          ;
 ; 16:1               ; 4 bits    ; 40 LEs        ; 12 LEs               ; 28 LEs                 ; Yes        ; |floating_point_adder_calc|keypad_input:keypad_input_inst|keypad_base:keypad_base|keypad_fsm:keypad_fsm|col[0]                                              ;
-; 5:1                ; 10 bits   ; 30 LEs        ; 20 LEs               ; 10 LEs                 ; Yes        ; |floating_point_adder_calc|mux3_to_1:mux3_to_1_inst|displayNum[6]                                                                                           ;
+; 5:1                ; 5 bits    ; 15 LEs        ; 10 LEs               ; 5 LEs                  ; Yes        ; |floating_point_adder_calc|mux3_to_1:mux3_to_1_inst|displayNum[13]                                                                                          ;
+; 6:1                ; 10 bits   ; 40 LEs        ; 30 LEs               ; 10 LEs                 ; Yes        ; |floating_point_adder_calc|mux3_to_1:mux3_to_1_inst|displayNum[6]                                                                                           ;
 ; 4:1                ; 4 bits    ; 8 LEs         ; 8 LEs                ; 0 LEs                  ; No         ; |floating_point_adder_calc|muxSevenSeg:muxSevenSeg_inst|Four2One_MUX:Four2One_MUX_inst|Mux0                                                                 ;
 ; 3:1                ; 4 bits    ; 8 LEs         ; 8 LEs                ; 0 LEs                  ; No         ; |floating_point_adder_calc|floating_point_adder:floating_point_adder_inst|barrel_right_shifter:mantissa_right_shifter|barrel_shifter_mux:shift8[7].mux3|out ;
 ; 4:1                ; 2 bits    ; 4 LEs         ; 4 LEs                ; 0 LEs                  ; No         ; |floating_point_adder_calc|floating_point_adder:floating_point_adder_inst|barrel_right_shifter:mantissa_right_shifter|barrel_shifter_mux:shift4[3].mux2|out ;
@@ -773,22 +774,22 @@ Note: In order to hide this table in the UI and the text report file, please set
 ; cycloneiii_ff         ; 143                         ;
 ;     CLR               ; 53                          ;
 ;     CLR SCLR          ; 1                           ;
-;     ENA               ; 46                          ;
-;     ENA SLD           ; 5                           ;
-;     SLD               ; 1                           ;
+;     ENA               ; 36                          ;
+;     ENA SCLR          ; 15                          ;
+;     SCLR              ; 1                           ;
 ;     plain             ; 37                          ;
-; cycloneiii_lcell_comb ; 274                         ;
+; cycloneiii_lcell_comb ; 282                         ;
 ;     arith             ; 47                          ;
 ;         2 data inputs ; 46                          ;
 ;         3 data inputs ; 1                           ;
-;     normal            ; 227                         ;
+;     normal            ; 235                         ;
 ;         1 data inputs ; 12                          ;
-;         2 data inputs ; 23                          ;
-;         3 data inputs ; 66                          ;
-;         4 data inputs ; 126                         ;
+;         2 data inputs ; 24                          ;
+;         3 data inputs ; 67                          ;
+;         4 data inputs ; 132                         ;
 ;                       ;                             ;
 ; Max LUT depth         ; 20.00                       ;
-; Average LUT depth     ; 8.66                        ;
+; Average LUT depth     ; 8.54                        ;
 +-----------------------+-----------------------------+
 
 
@@ -797,7 +798,7 @@ Note: In order to hide this table in the UI and the text report file, please set
 +----------------+--------------+
 ; Partition Name ; Elapsed Time ;
 +----------------+--------------+
-; Top            ; 00:00:00     ;
+; Top            ; 00:00:01     ;
 +----------------+--------------+
 
 
@@ -807,7 +808,7 @@ Note: In order to hide this table in the UI and the text report file, please set
 Info: *******************************************************************
 Info: Running Quartus Prime Analysis & Synthesis
     Info: Version 25.1std.0 Build 1129 10/21/2025 SC Lite Edition
-    Info: Processing started: Mon Nov 30 14:00:58 2026
+    Info: Processing started: Mon Nov 30 16:58:24 2026
 Info: Command: quartus_map --read_settings_files=on --write_settings_files=off floating_point_adder_calc -c floating_point_adder_calc
 Warning (18236): Number of processors has not been specified which may cause overloading on shared machines.  Set the global assignment NUM_PARALLEL_PROCESSORS in your QSF to an appropriate value for best performance.
 Info (20030): Parallel compilation is enabled and will use 8 of the 8 processors detected
@@ -900,8 +901,8 @@ Info (12128): Elaborating entity "RCA" for hierarchy "floating_point_adder:float
 Info (12128): Elaborating entity "exponentIncrementor" for hierarchy "floating_point_adder:floating_point_adder_inst|exponentIncrementor:exponentIncrementor_inst" File: C:/Users/Fredy/Documents/CSE3341/cse-3341-fall-2026-term-project-floating-point-adder-fpcrz10/src/floating_point_adder.sv Line: 69
 Warning (10230): Verilog HDL assignment warning at exponentIncrementor.sv(11): truncated value with size 32 to match size of target (5) File: C:/Users/Fredy/Documents/CSE3341/cse-3341-fall-2026-term-project-floating-point-adder-fpcrz10/src/exponentIncrementor.sv Line: 11
 Info (12128): Elaborating entity "mantissa_normalizer" for hierarchy "floating_point_adder:floating_point_adder_inst|mantissa_normalizer:mantissa_normalizer_inst" File: C:/Users/Fredy/Documents/CSE3341/cse-3341-fall-2026-term-project-floating-point-adder-fpcrz10/src/floating_point_adder.sv Line: 76
-Info (12128): Elaborating entity "mux3_to_1" for hierarchy "mux3_to_1:mux3_to_1_inst" File: C:/Users/Fredy/Documents/CSE3341/cse-3341-fall-2026-term-project-floating-point-adder-fpcrz10/src/floating_point_adder_calc.sv Line: 44
-Info (12128): Elaborating entity "muxSevenSeg" for hierarchy "muxSevenSeg:muxSevenSeg_inst" File: C:/Users/Fredy/Documents/CSE3341/cse-3341-fall-2026-term-project-floating-point-adder-fpcrz10/src/floating_point_adder_calc.sv Line: 57
+Info (12128): Elaborating entity "mux3_to_1" for hierarchy "mux3_to_1:mux3_to_1_inst" File: C:/Users/Fredy/Documents/CSE3341/cse-3341-fall-2026-term-project-floating-point-adder-fpcrz10/src/floating_point_adder_calc.sv Line: 45
+Info (12128): Elaborating entity "muxSevenSeg" for hierarchy "muxSevenSeg:muxSevenSeg_inst" File: C:/Users/Fredy/Documents/CSE3341/cse-3341-fall-2026-term-project-floating-point-adder-fpcrz10/src/floating_point_adder_calc.sv Line: 58
 Info (12128): Elaborating entity "controller" for hierarchy "muxSevenSeg:muxSevenSeg_inst|controller:controller_inst" File: C:/Users/Fredy/Documents/CSE3341/cse-3341-fall-2026-term-project-floating-point-adder-fpcrz10/src/muxSevenSeg.sv Line: 23
 Info (12128): Elaborating entity "clockLadder32" for hierarchy "muxSevenSeg:muxSevenSeg_inst|controller:controller_inst|clockLadder32:clockLadder32_inst" File: C:/Users/Fredy/Documents/CSE3341/cse-3341-fall-2026-term-project-floating-point-adder-fpcrz10/src/controller.sv Line: 18
 Info (12128): Elaborating entity "controller_FSM" for hierarchy "muxSevenSeg:muxSevenSeg_inst|controller:controller_inst|controller_FSM:FSM" File: C:/Users/Fredy/Documents/CSE3341/cse-3341-fall-2026-term-project-floating-point-adder-fpcrz10/src/controller.sv Line: 29
@@ -915,14 +916,14 @@ Info (286030): Timing-Driven Synthesis is running
 Info (17049): 16 registers lost all their fanouts during netlist optimizations.
 Info (16010): Generating hard_block partition "hard_block:auto_generated_inst"
     Info (16011): Adding 0 node(s), including 0 DDIO, 0 PLL, 0 transceiver and 0 LCELL
-Info (21057): Implemented 380 device resources after synthesis - the final resource count might be different
+Info (21057): Implemented 388 device resources after synthesis - the final resource count might be different
     Info (21058): Implemented 9 input pins
     Info (21059): Implemented 15 output pins
-    Info (21061): Implemented 356 logic cells
+    Info (21061): Implemented 364 logic cells
 Info: Quartus Prime Analysis & Synthesis was successful. 0 errors, 10 warnings
     Info: Peak virtual memory: 4845 megabytes
-    Info: Processing ended: Mon Nov 30 14:01:04 2026
-    Info: Elapsed time: 00:00:06
-    Info: Total CPU time (on all processors): 00:00:11
+    Info: Processing ended: Mon Nov 30 16:58:34 2026
+    Info: Elapsed time: 00:00:10
+    Info: Total CPU time (on all processors): 00:00:19
 
 

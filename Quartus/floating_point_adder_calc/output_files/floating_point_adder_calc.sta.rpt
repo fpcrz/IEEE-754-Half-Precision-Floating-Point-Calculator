@@ -1,5 +1,5 @@
 Timing Analyzer report for floating_point_adder_calc
-Mon Nov 30 14:01:16 2026
+Mon Nov 30 16:58:54 2026
 Quartus Prime Version 25.1std.0 Build 1129 10/21/2025 SC Lite Edition
 
 
@@ -92,13 +92,13 @@ on the Quartus Prime software download page.
 ; Number detected on machine ; 8           ;
 ; Maximum allowed            ; 8           ;
 ;                            ;             ;
-; Average used               ; 1.42        ;
+; Average used               ; 1.41        ;
 ; Maximum used               ; 8           ;
 ;                            ;             ;
 ; Usage by Processor         ; % Time Used ;
 ;     Processor 1            ; 100.0%      ;
-;     Processor 2            ;   6.1%      ;
-;     Processors 3-8         ;   6.1%      ;
+;     Processor 2            ;   5.9%      ;
+;     Processors 3-8         ;   5.9%      ;
 +----------------------------+-------------+
 
 
@@ -119,24 +119,24 @@ on the Quartus Prime software download page.
 +-------------+-----------------+------------------------------------------------------------------------------------------------------+------------------------------------------------+
 ; Fmax        ; Restricted Fmax ; Clock Name                                                                                           ; Note                                           ;
 +-------------+-----------------+------------------------------------------------------------------------------------------------------+------------------------------------------------+
-; 93.42 MHz   ; 93.42 MHz       ; clock                                                                                                ;                                                ;
-; 178.64 MHz  ; 178.64 MHz      ; row[0]                                                                                               ;                                                ;
-; 478.01 MHz  ; 416.15 MHz      ; keypad_input:keypad_input_inst|keypad_base:keypad_base|clock_div:keypad_clock_divider|clk_track      ; limit due to minimum period restriction (tmin) ;
-; 1142.86 MHz ; 416.15 MHz      ; muxSevenSeg:muxSevenSeg_inst|controller:controller_inst|clockLadder32:clockLadder32_inst|counter[17] ; limit due to minimum period restriction (tmin) ;
+; 90.23 MHz   ; 90.23 MHz       ; clock                                                                                                ;                                                ;
+; 163.88 MHz  ; 163.88 MHz      ; row[0]                                                                                               ;                                                ;
+; 498.75 MHz  ; 416.15 MHz      ; keypad_input:keypad_input_inst|keypad_base:keypad_base|clock_div:keypad_clock_divider|clk_track      ; limit due to minimum period restriction (tmin) ;
+; 1145.48 MHz ; 416.15 MHz      ; muxSevenSeg:muxSevenSeg_inst|controller:controller_inst|clockLadder32:clockLadder32_inst|counter[17] ; limit due to minimum period restriction (tmin) ;
 +-------------+-----------------+------------------------------------------------------------------------------------------------------+------------------------------------------------+
 This panel reports FMAX for every clock in the design, regardless of the user-specified clock periods.  FMAX is only computed for paths where the source and destination registers or ports are driven by the same clock.  Paths of different clocks, including generated clocks, are ignored.  For paths between a clock and its inversion, FMAX is computed as if the rising and falling edges are scaled along with FMAX, such that the duty cycle (in terms of a percentage) is maintained. Altera recommends that you always use clock constraints and other slack reports for sign-off analysis.
 
 
-+-------------------------------------------------------------------------------------------------------------------------------+
-; Slow 1200mV 85C Model Setup Summary                                                                                           ;
-+------------------------------------------------------------------------------------------------------+--------+---------------+
-; Clock                                                                                                ; Slack  ; End Point TNS ;
-+------------------------------------------------------------------------------------------------------+--------+---------------+
-; clock                                                                                                ; -9.704 ; -453.238      ;
-; row[0]                                                                                               ; -3.127 ; -37.787       ;
-; keypad_input:keypad_input_inst|keypad_base:keypad_base|clock_div:keypad_clock_divider|clk_track      ; -1.681 ; -9.317        ;
-; muxSevenSeg:muxSevenSeg_inst|controller:controller_inst|clockLadder32:clockLadder32_inst|counter[17] ; 0.125  ; 0.000         ;
-+------------------------------------------------------------------------------------------------------+--------+---------------+
++--------------------------------------------------------------------------------------------------------------------------------+
+; Slow 1200mV 85C Model Setup Summary                                                                                            ;
++------------------------------------------------------------------------------------------------------+---------+---------------+
+; Clock                                                                                                ; Slack   ; End Point TNS ;
++------------------------------------------------------------------------------------------------------+---------+---------------+
+; clock                                                                                                ; -10.083 ; -462.352      ;
+; row[0]                                                                                               ; -3.035  ; -40.146       ;
+; keypad_input:keypad_input_inst|keypad_base:keypad_base|clock_div:keypad_clock_divider|clk_track      ; -2.071  ; -11.617       ;
+; muxSevenSeg:muxSevenSeg_inst|controller:controller_inst|clockLadder32:clockLadder32_inst|counter[17] ; 0.127   ; 0.000         ;
++------------------------------------------------------------------------------------------------------+---------+---------------+
 
 
 +-------------------------------------------------------------------------------------------------------------------------------+
@@ -144,10 +144,10 @@ This panel reports FMAX for every clock in the design, regardless of the user-sp
 +------------------------------------------------------------------------------------------------------+--------+---------------+
 ; Clock                                                                                                ; Slack  ; End Point TNS ;
 +------------------------------------------------------------------------------------------------------+--------+---------------+
-; row[0]                                                                                               ; -0.495 ; -0.928        ;
-; keypad_input:keypad_input_inst|keypad_base:keypad_base|clock_div:keypad_clock_divider|clk_track      ; 0.211  ; 0.000         ;
-; clock                                                                                                ; 0.340  ; 0.000         ;
-; muxSevenSeg:muxSevenSeg_inst|controller:controller_inst|clockLadder32:clockLadder32_inst|counter[17] ; 0.420  ; 0.000         ;
+; row[0]                                                                                               ; -0.898 ; -2.935        ;
+; clock                                                                                                ; 0.344  ; 0.000         ;
+; keypad_input:keypad_input_inst|keypad_base:keypad_base|clock_div:keypad_clock_divider|clk_track      ; 0.378  ; 0.000         ;
+; muxSevenSeg:muxSevenSeg_inst|controller:controller_inst|clockLadder32:clockLadder32_inst|counter[17] ; 0.423  ; 0.000         ;
 +------------------------------------------------------------------------------------------------------+--------+---------------+
 
 
@@ -169,7 +169,7 @@ No paths to report.
 ; Clock                                                                                                ; Slack  ; End Point TNS ;
 +------------------------------------------------------------------------------------------------------+--------+---------------+
 ; clock                                                                                                ; -3.000 ; -164.345      ;
-; row[0]                                                                                               ; -3.000 ; -90.634       ;
+; row[0]                                                                                               ; -3.000 ; -100.949      ;
 ; keypad_input:keypad_input_inst|keypad_base:keypad_base|clock_div:keypad_clock_divider|clk_track      ; -1.403 ; -11.224       ;
 ; muxSevenSeg:muxSevenSeg_inst|controller:controller_inst|clockLadder32:clockLadder32_inst|counter[17] ; -1.403 ; -5.612        ;
 +------------------------------------------------------------------------------------------------------+--------+---------------+
@@ -187,10 +187,10 @@ Design MTBF is not calculated because the design doesn't meet its timing require
 +-------------+-----------------+------------------------------------------------------------------------------------------------------+------------------------------------------------+
 ; Fmax        ; Restricted Fmax ; Clock Name                                                                                           ; Note                                           ;
 +-------------+-----------------+------------------------------------------------------------------------------------------------------+------------------------------------------------+
-; 101.22 MHz  ; 101.22 MHz      ; clock                                                                                                ;                                                ;
-; 198.81 MHz  ; 198.81 MHz      ; row[0]                                                                                               ;                                                ;
-; 521.92 MHz  ; 416.15 MHz      ; keypad_input:keypad_input_inst|keypad_base:keypad_base|clock_div:keypad_clock_divider|clk_track      ; limit due to minimum period restriction (tmin) ;
-; 1248.44 MHz ; 416.15 MHz      ; muxSevenSeg:muxSevenSeg_inst|controller:controller_inst|clockLadder32:clockLadder32_inst|counter[17] ; limit due to minimum period restriction (tmin) ;
+; 98.71 MHz   ; 98.71 MHz       ; clock                                                                                                ;                                                ;
+; 182.15 MHz  ; 182.15 MHz      ; row[0]                                                                                               ;                                                ;
+; 543.18 MHz  ; 416.15 MHz      ; keypad_input:keypad_input_inst|keypad_base:keypad_base|clock_div:keypad_clock_divider|clk_track      ; limit due to minimum period restriction (tmin) ;
+; 1246.88 MHz ; 416.15 MHz      ; muxSevenSeg:muxSevenSeg_inst|controller:controller_inst|clockLadder32:clockLadder32_inst|counter[17] ; limit due to minimum period restriction (tmin) ;
 +-------------+-----------------+------------------------------------------------------------------------------------------------------+------------------------------------------------+
 This panel reports FMAX for every clock in the design, regardless of the user-specified clock periods.  FMAX is only computed for paths where the source and destination registers or ports are driven by the same clock.  Paths of different clocks, including generated clocks, are ignored.  For paths between a clock and its inversion, FMAX is computed as if the rising and falling edges are scaled along with FMAX, such that the duty cycle (in terms of a percentage) is maintained. Altera recommends that you always use clock constraints and other slack reports for sign-off analysis.
 
@@ -200,10 +200,10 @@ This panel reports FMAX for every clock in the design, regardless of the user-sp
 +------------------------------------------------------------------------------------------------------+--------+---------------+
 ; Clock                                                                                                ; Slack  ; End Point TNS ;
 +------------------------------------------------------------------------------------------------------+--------+---------------+
-; clock                                                                                                ; -8.879 ; -408.413      ;
-; row[0]                                                                                               ; -2.919 ; -33.827       ;
-; keypad_input:keypad_input_inst|keypad_base:keypad_base|clock_div:keypad_clock_divider|clk_track      ; -1.509 ; -8.097        ;
-; muxSevenSeg:muxSevenSeg_inst|controller:controller_inst|clockLadder32:clockLadder32_inst|counter[17] ; 0.199  ; 0.000         ;
+; clock                                                                                                ; -9.131 ; -415.784      ;
+; row[0]                                                                                               ; -2.805 ; -35.897       ;
+; keypad_input:keypad_input_inst|keypad_base:keypad_base|clock_div:keypad_clock_divider|clk_track      ; -1.871 ; -10.249       ;
+; muxSevenSeg:muxSevenSeg_inst|controller:controller_inst|clockLadder32:clockLadder32_inst|counter[17] ; 0.198  ; 0.000         ;
 +------------------------------------------------------------------------------------------------------+--------+---------------+
 
 
@@ -212,10 +212,10 @@ This panel reports FMAX for every clock in the design, regardless of the user-sp
 +------------------------------------------------------------------------------------------------------+--------+---------------+
 ; Clock                                                                                                ; Slack  ; End Point TNS ;
 +------------------------------------------------------------------------------------------------------+--------+---------------+
-; row[0]                                                                                               ; -0.553 ; -1.140        ;
-; keypad_input:keypad_input_inst|keypad_base:keypad_base|clock_div:keypad_clock_divider|clk_track      ; 0.186  ; 0.000         ;
-; clock                                                                                                ; 0.305  ; 0.000         ;
-; muxSevenSeg:muxSevenSeg_inst|controller:controller_inst|clockLadder32:clockLadder32_inst|counter[17] ; 0.388  ; 0.000         ;
+; row[0]                                                                                               ; -0.767 ; -2.663        ;
+; clock                                                                                                ; 0.310  ; 0.000         ;
+; keypad_input:keypad_input_inst|keypad_base:keypad_base|clock_div:keypad_clock_divider|clk_track      ; 0.339  ; 0.000         ;
+; muxSevenSeg:muxSevenSeg_inst|controller:controller_inst|clockLadder32:clockLadder32_inst|counter[17] ; 0.390  ; 0.000         ;
 +------------------------------------------------------------------------------------------------------+--------+---------------+
 
 
@@ -237,7 +237,7 @@ No paths to report.
 ; Clock                                                                                                ; Slack  ; End Point TNS ;
 +------------------------------------------------------------------------------------------------------+--------+---------------+
 ; clock                                                                                                ; -3.000 ; -164.345      ;
-; row[0]                                                                                               ; -3.000 ; -84.464       ;
+; row[0]                                                                                               ; -3.000 ; -93.888       ;
 ; keypad_input:keypad_input_inst|keypad_base:keypad_base|clock_div:keypad_clock_divider|clk_track      ; -1.403 ; -11.224       ;
 ; muxSevenSeg:muxSevenSeg_inst|controller:controller_inst|clockLadder32:clockLadder32_inst|counter[17] ; -1.403 ; -5.612        ;
 +------------------------------------------------------------------------------------------------------+--------+---------------+
@@ -255,10 +255,10 @@ Design MTBF is not calculated because the design doesn't meet its timing require
 +------------------------------------------------------------------------------------------------------+--------+---------------+
 ; Clock                                                                                                ; Slack  ; End Point TNS ;
 +------------------------------------------------------------------------------------------------------+--------+---------------+
-; clock                                                                                                ; -3.544 ; -146.048      ;
-; row[0]                                                                                               ; -1.099 ; -16.210       ;
-; keypad_input:keypad_input_inst|keypad_base:keypad_base|clock_div:keypad_clock_divider|clk_track      ; -0.644 ; -2.278        ;
-; muxSevenSeg:muxSevenSeg_inst|controller:controller_inst|clockLadder32:clockLadder32_inst|counter[17] ; 0.624  ; 0.000         ;
+; clock                                                                                                ; -3.695 ; -149.450      ;
+; row[0]                                                                                               ; -1.200 ; -17.410       ;
+; keypad_input:keypad_input_inst|keypad_base:keypad_base|clock_div:keypad_clock_divider|clk_track      ; -0.839 ; -3.027        ;
+; muxSevenSeg:muxSevenSeg_inst|controller:controller_inst|clockLadder32:clockLadder32_inst|counter[17] ; 0.619  ; 0.000         ;
 +------------------------------------------------------------------------------------------------------+--------+---------------+
 
 
@@ -267,10 +267,10 @@ Design MTBF is not calculated because the design doesn't meet its timing require
 +------------------------------------------------------------------------------------------------------+--------+---------------+
 ; Clock                                                                                                ; Slack  ; End Point TNS ;
 +------------------------------------------------------------------------------------------------------+--------+---------------+
-; row[0]                                                                                               ; -0.334 ; -0.647        ;
-; keypad_input:keypad_input_inst|keypad_base:keypad_base|clock_div:keypad_clock_divider|clk_track      ; 0.088  ; 0.000         ;
-; clock                                                                                                ; 0.147  ; 0.000         ;
-; muxSevenSeg:muxSevenSeg_inst|controller:controller_inst|clockLadder32:clockLadder32_inst|counter[17] ; 0.166  ; 0.000         ;
+; row[0]                                                                                               ; -0.420 ; -1.422        ;
+; clock                                                                                                ; 0.148  ; 0.000         ;
+; keypad_input:keypad_input_inst|keypad_base:keypad_base|clock_div:keypad_clock_divider|clk_track      ; 0.166  ; 0.000         ;
+; muxSevenSeg:muxSevenSeg_inst|controller:controller_inst|clockLadder32:clockLadder32_inst|counter[17] ; 0.167  ; 0.000         ;
 +------------------------------------------------------------------------------------------------------+--------+---------------+
 
 
@@ -291,8 +291,8 @@ No paths to report.
 +------------------------------------------------------------------------------------------------------+--------+---------------+
 ; Clock                                                                                                ; Slack  ; End Point TNS ;
 +------------------------------------------------------------------------------------------------------+--------+---------------+
-; clock                                                                                                ; -3.000 ; -122.602      ;
-; row[0]                                                                                               ; -3.000 ; -51.400       ;
+; clock                                                                                                ; -3.000 ; -122.459      ;
+; row[0]                                                                                               ; -3.000 ; -54.025       ;
 ; keypad_input:keypad_input_inst|keypad_base:keypad_base|clock_div:keypad_clock_divider|clk_track      ; -1.000 ; -8.000        ;
 ; muxSevenSeg:muxSevenSeg_inst|controller:controller_inst|clockLadder32:clockLadder32_inst|counter[17] ; -1.000 ; -4.000        ;
 +------------------------------------------------------------------------------------------------------+--------+---------------+
@@ -301,12 +301,7 @@ No paths to report.
 ----------------------------------------------
 ; Fast 1200mV 0C Model Metastability Summary ;
 ----------------------------------------------
-The design MTBF is not calculated because there are no specified synchronizers in the design.
-Number of Synchronizer Chains Found: 15
-Shortest Synchronizer Chain: 2 Registers
-Fraction of Chains for which MTBFs Could Not be Calculated: 1.000
-Worst Case Available Settling Time: 0.035 ns
-
+Design MTBF is not calculated because the design doesn't meet its timing requirements.
 
 
 
@@ -315,16 +310,16 @@ Worst Case Available Settling Time: 0.035 ns
 +-------------------------------------------------------------------------------------------------------+----------+--------+----------+---------+---------------------+
 ; Clock                                                                                                 ; Setup    ; Hold   ; Recovery ; Removal ; Minimum Pulse Width ;
 +-------------------------------------------------------------------------------------------------------+----------+--------+----------+---------+---------------------+
-; Worst-case Slack                                                                                      ; -9.704   ; -0.553 ; N/A      ; N/A     ; -3.000              ;
-;  clock                                                                                                ; -9.704   ; 0.147  ; N/A      ; N/A     ; -3.000              ;
-;  keypad_input:keypad_input_inst|keypad_base:keypad_base|clock_div:keypad_clock_divider|clk_track      ; -1.681   ; 0.088  ; N/A      ; N/A     ; -1.403              ;
-;  muxSevenSeg:muxSevenSeg_inst|controller:controller_inst|clockLadder32:clockLadder32_inst|counter[17] ; 0.125    ; 0.166  ; N/A      ; N/A     ; -1.403              ;
-;  row[0]                                                                                               ; -3.127   ; -0.553 ; N/A      ; N/A     ; -3.000              ;
-; Design-wide TNS                                                                                       ; -500.342 ; -1.14  ; 0.0      ; 0.0     ; -271.815            ;
-;  clock                                                                                                ; -453.238 ; 0.000  ; N/A      ; N/A     ; -164.345            ;
-;  keypad_input:keypad_input_inst|keypad_base:keypad_base|clock_div:keypad_clock_divider|clk_track      ; -9.317   ; 0.000  ; N/A      ; N/A     ; -11.224             ;
+; Worst-case Slack                                                                                      ; -10.083  ; -0.898 ; N/A      ; N/A     ; -3.000              ;
+;  clock                                                                                                ; -10.083  ; 0.148  ; N/A      ; N/A     ; -3.000              ;
+;  keypad_input:keypad_input_inst|keypad_base:keypad_base|clock_div:keypad_clock_divider|clk_track      ; -2.071   ; 0.166  ; N/A      ; N/A     ; -1.403              ;
+;  muxSevenSeg:muxSevenSeg_inst|controller:controller_inst|clockLadder32:clockLadder32_inst|counter[17] ; 0.127    ; 0.167  ; N/A      ; N/A     ; -1.403              ;
+;  row[0]                                                                                               ; -3.035   ; -0.898 ; N/A      ; N/A     ; -3.000              ;
+; Design-wide TNS                                                                                       ; -514.115 ; -2.935 ; 0.0      ; 0.0     ; -282.13             ;
+;  clock                                                                                                ; -462.352 ; 0.000  ; N/A      ; N/A     ; -164.345            ;
+;  keypad_input:keypad_input_inst|keypad_base:keypad_base|clock_div:keypad_clock_divider|clk_track      ; -11.617  ; 0.000  ; N/A      ; N/A     ; -11.224             ;
 ;  muxSevenSeg:muxSevenSeg_inst|controller:controller_inst|clockLadder32:clockLadder32_inst|counter[17] ; 0.000    ; 0.000  ; N/A      ; N/A     ; -5.612              ;
-;  row[0]                                                                                               ; -37.787  ; -1.140 ; N/A      ; N/A     ; -90.634             ;
+;  row[0]                                                                                               ; -40.146  ; -2.935 ; N/A      ; N/A     ; -100.949            ;
 +-------------------------------------------------------------------------------------------------------+----------+--------+----------+---------+---------------------+
 
 
@@ -453,7 +448,7 @@ Worst Case Available Settling Time: 0.035 ns
 +------------------------------------------------------------------------------------------------------+------------------------------------------------------------------------------------------------------+----------+----------+----------+----------+
 ; From Clock                                                                                           ; To Clock                                                                                             ; RR Paths ; FR Paths ; RF Paths ; FF Paths ;
 +------------------------------------------------------------------------------------------------------+------------------------------------------------------------------------------------------------------+----------+----------+----------+----------+
-; clock                                                                                                ; clock                                                                                                ; 170190   ; 0        ; 0        ; 0        ;
+; clock                                                                                                ; clock                                                                                                ; 174993   ; 0        ; 0        ; 0        ;
 ; keypad_input:keypad_input_inst|keypad_base:keypad_base|clock_div:keypad_clock_divider|clk_track      ; clock                                                                                                ; 1        ; 1        ; 0        ; 0        ;
 ; muxSevenSeg:muxSevenSeg_inst|controller:controller_inst|clockLadder32:clockLadder32_inst|counter[17] ; clock                                                                                                ; 1        ; 1        ; 0        ; 0        ;
 ; row[0]                                                                                               ; clock                                                                                                ; 32       ; 32       ; 0        ; 0        ;
@@ -461,7 +456,7 @@ Worst Case Available Settling Time: 0.035 ns
 ; row[0]                                                                                               ; keypad_input:keypad_input_inst|keypad_base:keypad_base|clock_div:keypad_clock_divider|clk_track      ; 6        ; 6        ; 0        ; 0        ;
 ; muxSevenSeg:muxSevenSeg_inst|controller:controller_inst|clockLadder32:clockLadder32_inst|counter[17] ; muxSevenSeg:muxSevenSeg_inst|controller:controller_inst|clockLadder32:clockLadder32_inst|counter[17] ; 4        ; 0        ; 0        ; 0        ;
 ; keypad_input:keypad_input_inst|keypad_base:keypad_base|clock_div:keypad_clock_divider|clk_track      ; row[0]                                                                                               ; 64       ; 0        ; 64       ; 0        ;
-; row[0]                                                                                               ; row[0]                                                                                               ; 36       ; 36       ; 36       ; 36       ;
+; row[0]                                                                                               ; row[0]                                                                                               ; 38       ; 38       ; 38       ; 38       ;
 +------------------------------------------------------------------------------------------------------+------------------------------------------------------------------------------------------------------+----------+----------+----------+----------+
 Entries labeled "false path" only account for clock-to-clock false paths and not path-based false paths. As a result, actual path counts may be lower than reported.
 
@@ -471,7 +466,7 @@ Entries labeled "false path" only account for clock-to-clock false paths and not
 +------------------------------------------------------------------------------------------------------+------------------------------------------------------------------------------------------------------+----------+----------+----------+----------+
 ; From Clock                                                                                           ; To Clock                                                                                             ; RR Paths ; FR Paths ; RF Paths ; FF Paths ;
 +------------------------------------------------------------------------------------------------------+------------------------------------------------------------------------------------------------------+----------+----------+----------+----------+
-; clock                                                                                                ; clock                                                                                                ; 170190   ; 0        ; 0        ; 0        ;
+; clock                                                                                                ; clock                                                                                                ; 174993   ; 0        ; 0        ; 0        ;
 ; keypad_input:keypad_input_inst|keypad_base:keypad_base|clock_div:keypad_clock_divider|clk_track      ; clock                                                                                                ; 1        ; 1        ; 0        ; 0        ;
 ; muxSevenSeg:muxSevenSeg_inst|controller:controller_inst|clockLadder32:clockLadder32_inst|counter[17] ; clock                                                                                                ; 1        ; 1        ; 0        ; 0        ;
 ; row[0]                                                                                               ; clock                                                                                                ; 32       ; 32       ; 0        ; 0        ;
@@ -479,7 +474,7 @@ Entries labeled "false path" only account for clock-to-clock false paths and not
 ; row[0]                                                                                               ; keypad_input:keypad_input_inst|keypad_base:keypad_base|clock_div:keypad_clock_divider|clk_track      ; 6        ; 6        ; 0        ; 0        ;
 ; muxSevenSeg:muxSevenSeg_inst|controller:controller_inst|clockLadder32:clockLadder32_inst|counter[17] ; muxSevenSeg:muxSevenSeg_inst|controller:controller_inst|clockLadder32:clockLadder32_inst|counter[17] ; 4        ; 0        ; 0        ; 0        ;
 ; keypad_input:keypad_input_inst|keypad_base:keypad_base|clock_div:keypad_clock_divider|clk_track      ; row[0]                                                                                               ; 64       ; 0        ; 64       ; 0        ;
-; row[0]                                                                                               ; row[0]                                                                                               ; 36       ; 36       ; 36       ; 36       ;
+; row[0]                                                                                               ; row[0]                                                                                               ; 38       ; 38       ; 38       ; 38       ;
 +------------------------------------------------------------------------------------------------------+------------------------------------------------------------------------------------------------------+----------+----------+----------+----------+
 Entries labeled "false path" only account for clock-to-clock false paths and not path-based false paths. As a result, actual path counts may be lower than reported.
 
@@ -504,7 +499,7 @@ No non-DPA dedicated SERDES Receiver circuitry present in device or used in desi
 ; Illegal Clocks                  ; 0     ; 0    ;
 ; Unconstrained Clocks            ; 0     ; 0    ;
 ; Unconstrained Input Ports       ; 7     ; 7    ;
-; Unconstrained Input Port Paths  ; 174   ; 174  ;
+; Unconstrained Input Port Paths  ; 222   ; 222  ;
 ; Unconstrained Output Ports      ; 15    ; 15   ;
 ; Unconstrained Output Port Paths ; 141   ; 141  ;
 +---------------------------------+-------+------+
@@ -604,7 +599,7 @@ No non-DPA dedicated SERDES Receiver circuitry present in device or used in desi
 Info: *******************************************************************
 Info: Running Quartus Prime Timing Analyzer
     Info: Version 25.1std.0 Build 1129 10/21/2025 SC Lite Edition
-    Info: Processing started: Mon Nov 30 14:01:15 2026
+    Info: Processing started: Mon Nov 30 16:58:52 2026
 Info: Command: quartus_sta floating_point_adder_calc -c floating_point_adder_calc
 Info: qsta_default_script.tcl version: #1
 Warning (18236): Number of processors has not been specified which may cause overloading on shared machines.  Set the global assignment NUM_PARALLEL_PROCESSORS in your QSF to an appropriate value for best performance.
@@ -624,27 +619,27 @@ Info: Found TIMING_ANALYZER_REPORT_SCRIPT_INCLUDE_DEFAULT_ANALYSIS = ON
 Info: Analyzing Slow 1200mV 85C Model
 Info: Can't run Report Timing Closure Recommendations. The current device family is not supported.
 Critical Warning (332148): Timing requirements not met
-Info (332146): Worst-case setup slack is -9.704
+Info (332146): Worst-case setup slack is -10.083
     Info (332119):     Slack       End Point TNS Clock 
     Info (332119): ========= =================== =====================
-    Info (332119):    -9.704            -453.238 clock 
-    Info (332119):    -3.127             -37.787 row[0] 
-    Info (332119):    -1.681              -9.317 keypad_input:keypad_input_inst|keypad_base:keypad_base|clock_div:keypad_clock_divider|clk_track 
-    Info (332119):     0.125               0.000 muxSevenSeg:muxSevenSeg_inst|controller:controller_inst|clockLadder32:clockLadder32_inst|counter[17] 
-Info (332146): Worst-case hold slack is -0.495
+    Info (332119):   -10.083            -462.352 clock 
+    Info (332119):    -3.035             -40.146 row[0] 
+    Info (332119):    -2.071             -11.617 keypad_input:keypad_input_inst|keypad_base:keypad_base|clock_div:keypad_clock_divider|clk_track 
+    Info (332119):     0.127               0.000 muxSevenSeg:muxSevenSeg_inst|controller:controller_inst|clockLadder32:clockLadder32_inst|counter[17] 
+Info (332146): Worst-case hold slack is -0.898
     Info (332119):     Slack       End Point TNS Clock 
     Info (332119): ========= =================== =====================
-    Info (332119):    -0.495              -0.928 row[0] 
-    Info (332119):     0.211               0.000 keypad_input:keypad_input_inst|keypad_base:keypad_base|clock_div:keypad_clock_divider|clk_track 
-    Info (332119):     0.340               0.000 clock 
-    Info (332119):     0.420               0.000 muxSevenSeg:muxSevenSeg_inst|controller:controller_inst|clockLadder32:clockLadder32_inst|counter[17] 
+    Info (332119):    -0.898              -2.935 row[0] 
+    Info (332119):     0.344               0.000 clock 
+    Info (332119):     0.378               0.000 keypad_input:keypad_input_inst|keypad_base:keypad_base|clock_div:keypad_clock_divider|clk_track 
+    Info (332119):     0.423               0.000 muxSevenSeg:muxSevenSeg_inst|controller:controller_inst|clockLadder32:clockLadder32_inst|counter[17] 
 Info (332140): No Recovery paths to report
 Info (332140): No Removal paths to report
 Info (332146): Worst-case minimum pulse width slack is -3.000
     Info (332119):     Slack       End Point TNS Clock 
     Info (332119): ========= =================== =====================
     Info (332119):    -3.000            -164.345 clock 
-    Info (332119):    -3.000             -90.634 row[0] 
+    Info (332119):    -3.000            -100.949 row[0] 
     Info (332119):    -1.403             -11.224 keypad_input:keypad_input_inst|keypad_base:keypad_base|clock_div:keypad_clock_divider|clk_track 
     Info (332119):    -1.403              -5.612 muxSevenSeg:muxSevenSeg_inst|controller:controller_inst|clockLadder32:clockLadder32_inst|counter[17] 
 Info (332114): Report Metastability: Found 15 synchronizer chains.
@@ -654,27 +649,27 @@ Info (334003): Started post-fitting delay annotation
 Info (334004): Delay annotation completed successfully
 Info (332123): Deriving Clock Uncertainty. Please refer to report_sdc in the Timing Analyzer to see clock uncertainties.
 Critical Warning (332148): Timing requirements not met
-Info (332146): Worst-case setup slack is -8.879
+Info (332146): Worst-case setup slack is -9.131
     Info (332119):     Slack       End Point TNS Clock 
     Info (332119): ========= =================== =====================
-    Info (332119):    -8.879            -408.413 clock 
-    Info (332119):    -2.919             -33.827 row[0] 
-    Info (332119):    -1.509              -8.097 keypad_input:keypad_input_inst|keypad_base:keypad_base|clock_div:keypad_clock_divider|clk_track 
-    Info (332119):     0.199               0.000 muxSevenSeg:muxSevenSeg_inst|controller:controller_inst|clockLadder32:clockLadder32_inst|counter[17] 
-Info (332146): Worst-case hold slack is -0.553
+    Info (332119):    -9.131            -415.784 clock 
+    Info (332119):    -2.805             -35.897 row[0] 
+    Info (332119):    -1.871             -10.249 keypad_input:keypad_input_inst|keypad_base:keypad_base|clock_div:keypad_clock_divider|clk_track 
+    Info (332119):     0.198               0.000 muxSevenSeg:muxSevenSeg_inst|controller:controller_inst|clockLadder32:clockLadder32_inst|counter[17] 
+Info (332146): Worst-case hold slack is -0.767
     Info (332119):     Slack       End Point TNS Clock 
     Info (332119): ========= =================== =====================
-    Info (332119):    -0.553              -1.140 row[0] 
-    Info (332119):     0.186               0.000 keypad_input:keypad_input_inst|keypad_base:keypad_base|clock_div:keypad_clock_divider|clk_track 
-    Info (332119):     0.305               0.000 clock 
-    Info (332119):     0.388               0.000 muxSevenSeg:muxSevenSeg_inst|controller:controller_inst|clockLadder32:clockLadder32_inst|counter[17] 
+    Info (332119):    -0.767              -2.663 row[0] 
+    Info (332119):     0.310               0.000 clock 
+    Info (332119):     0.339               0.000 keypad_input:keypad_input_inst|keypad_base:keypad_base|clock_div:keypad_clock_divider|clk_track 
+    Info (332119):     0.390               0.000 muxSevenSeg:muxSevenSeg_inst|controller:controller_inst|clockLadder32:clockLadder32_inst|counter[17] 
 Info (332140): No Recovery paths to report
 Info (332140): No Removal paths to report
 Info (332146): Worst-case minimum pulse width slack is -3.000
     Info (332119):     Slack       End Point TNS Clock 
     Info (332119): ========= =================== =====================
     Info (332119):    -3.000            -164.345 clock 
-    Info (332119):    -3.000             -84.464 row[0] 
+    Info (332119):    -3.000             -93.888 row[0] 
     Info (332119):    -1.403             -11.224 keypad_input:keypad_input_inst|keypad_base:keypad_base|clock_div:keypad_clock_divider|clk_track 
     Info (332119):    -1.403              -5.612 muxSevenSeg:muxSevenSeg_inst|controller:controller_inst|clockLadder32:clockLadder32_inst|counter[17] 
 Info (332114): Report Metastability: Found 15 synchronizer chains.
@@ -682,42 +677,37 @@ Info (332114): Report Metastability: Found 15 synchronizer chains.
 Info: Analyzing Fast 1200mV 0C Model
 Info (332123): Deriving Clock Uncertainty. Please refer to report_sdc in the Timing Analyzer to see clock uncertainties.
 Critical Warning (332148): Timing requirements not met
-Info (332146): Worst-case setup slack is -3.544
+Info (332146): Worst-case setup slack is -3.695
     Info (332119):     Slack       End Point TNS Clock 
     Info (332119): ========= =================== =====================
-    Info (332119):    -3.544            -146.048 clock 
-    Info (332119):    -1.099             -16.210 row[0] 
-    Info (332119):    -0.644              -2.278 keypad_input:keypad_input_inst|keypad_base:keypad_base|clock_div:keypad_clock_divider|clk_track 
-    Info (332119):     0.624               0.000 muxSevenSeg:muxSevenSeg_inst|controller:controller_inst|clockLadder32:clockLadder32_inst|counter[17] 
-Info (332146): Worst-case hold slack is -0.334
+    Info (332119):    -3.695            -149.450 clock 
+    Info (332119):    -1.200             -17.410 row[0] 
+    Info (332119):    -0.839              -3.027 keypad_input:keypad_input_inst|keypad_base:keypad_base|clock_div:keypad_clock_divider|clk_track 
+    Info (332119):     0.619               0.000 muxSevenSeg:muxSevenSeg_inst|controller:controller_inst|clockLadder32:clockLadder32_inst|counter[17] 
+Info (332146): Worst-case hold slack is -0.420
     Info (332119):     Slack       End Point TNS Clock 
     Info (332119): ========= =================== =====================
-    Info (332119):    -0.334              -0.647 row[0] 
-    Info (332119):     0.088               0.000 keypad_input:keypad_input_inst|keypad_base:keypad_base|clock_div:keypad_clock_divider|clk_track 
-    Info (332119):     0.147               0.000 clock 
-    Info (332119):     0.166               0.000 muxSevenSeg:muxSevenSeg_inst|controller:controller_inst|clockLadder32:clockLadder32_inst|counter[17] 
+    Info (332119):    -0.420              -1.422 row[0] 
+    Info (332119):     0.148               0.000 clock 
+    Info (332119):     0.166               0.000 keypad_input:keypad_input_inst|keypad_base:keypad_base|clock_div:keypad_clock_divider|clk_track 
+    Info (332119):     0.167               0.000 muxSevenSeg:muxSevenSeg_inst|controller:controller_inst|clockLadder32:clockLadder32_inst|counter[17] 
 Info (332140): No Recovery paths to report
 Info (332140): No Removal paths to report
 Info (332146): Worst-case minimum pulse width slack is -3.000
     Info (332119):     Slack       End Point TNS Clock 
     Info (332119): ========= =================== =====================
-    Info (332119):    -3.000            -122.602 clock 
-    Info (332119):    -3.000             -51.400 row[0] 
+    Info (332119):    -3.000            -122.459 clock 
+    Info (332119):    -3.000             -54.025 row[0] 
     Info (332119):    -1.000              -8.000 keypad_input:keypad_input_inst|keypad_base:keypad_base|clock_div:keypad_clock_divider|clk_track 
     Info (332119):    -1.000              -4.000 muxSevenSeg:muxSevenSeg_inst|controller:controller_inst|clockLadder32:clockLadder32_inst|counter[17] 
 Info (332114): Report Metastability: Found 15 synchronizer chains.
-    Info (332114): The design MTBF is not calculated because there are no specified synchronizers in the design.
-    Info (332114): Number of Synchronizer Chains Found: 15
-    Info (332114): Shortest Synchronizer Chain: 2 Registers
-    Info (332114): Fraction of Chains for which MTBFs Could Not be Calculated: 1.000
-    Info (332114): Worst Case Available Settling Time: 0.035 ns
-    Info (332114): 
+    Info (332114): Design MTBF is not calculated because the design doesn't meet its timing requirements.
 Info (332102): Design is not fully constrained for setup requirements
 Info (332102): Design is not fully constrained for hold requirements
 Info: Quartus Prime Timing Analyzer was successful. 0 errors, 5 warnings
     Info: Peak virtual memory: 4943 megabytes
-    Info: Processing ended: Mon Nov 30 14:01:16 2026
-    Info: Elapsed time: 00:00:01
-    Info: Total CPU time (on all processors): 00:00:02
+    Info: Processing ended: Mon Nov 30 16:58:54 2026
+    Info: Elapsed time: 00:00:02
+    Info: Total CPU time (on all processors): 00:00:03
 
 

@@ -1,0 +1,7 @@
+module floating_point_adder_tb
+
+//Inputs
+
+logic [15;0]a,b;
+
+endmodule

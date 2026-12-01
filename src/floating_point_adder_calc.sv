@@ -36,6 +36,7 @@ mux3_to_1 mux3_to_1_inst
 	.loadA(loadA) ,	// input  loadA_sig
 	.loadB(loadB) ,	// input  loadB_sig
 	.loadSum(loadSum) ,	// input  loadSum_sig
+	.reset(reset) ,
 	.num(keypad_output) ,	// input [15:0] num_sig
 	.sum(result) ,	// input [15:0] sum_sig
 	.displayNum(displayNum) ,	// output [15:0] displayNum_sig

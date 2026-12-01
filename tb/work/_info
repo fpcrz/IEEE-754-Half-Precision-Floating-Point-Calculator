@@ -1,0 +1,846 @@
+m255
+K4
+z2
+Z0 !s12c _opt
+Z1 !s99 nomlopt
+R0
+R1
+!s11f MIXED_VERSIONS
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+Z2 dC:/Users/Fredy/Documents/CSE3341/cse-3341-fall-2026-term-project-floating-point-adder-fpcrz10/tb
+T_opt
+!i145 1
+!i144 0
+!s110 1796074526
+VAOPC0VOgS0F;IUDlSg2W13
+04 23 4 work floating_point_adder_tb fast 0
+=1-c895ce69bc07-6b0dec1d-37c-1d94
+R1
+!s12f OEM100
+!s12b OEM100
+!s124 OEM10U83 
+!s135 nogc
+o-quiet -auto_acc_if_foreign -work work +acc
+tCvgOpt 0 defaultOptions 1107585188
+n@_opt
+OL;O;2025.2;82
+R2
+vbarrel_right_shifter
+Z3 2../src/CarrySelectAdder.sv|../src/Four2One_MUX.sv|../src/HEX2Seven.sv|../src/KeyPadInterface.sv|../src/KeypadCrawler.sv|../src/PIPO.sv|../src/RCA.sv|../src/barrel_right_shifter.sv|../src/barrel_shifter_mux.sv|../src/clockLadder32.sv|../src/clock_div.sv|../src/controller.sv|../src/controller_FSM.sv|../src/exponentIncrementor.sv|../src/exponent_inc_mux.sv|../src/floating_point_adder.sv|../src/floating_point_adder_calc.sv|../src/fullAdder.sv|../src/halfADDER.sv|../src/keypad_base.sv|../src/keypad_decoder.sv|../src/keypad_fsm.sv|../src/keypad_input.sv|../src/mantissa_normalizer.sv|../src/mantissa_shifter_mux.sv|../src/modular_exponent_subtractor.sv|../src/mux3_to_1.sv|../src/muxSevenSeg.sv|../src/shift_reg.sv|../src/twoSIGN.sv|../src/two_to_one_mux.sv
+Z4 DXx6 sv_std 3 std 0 22 @5XbY]_OacJl=`ToSm<M^0
+Z5 !s110 1796074168
+!i10b 1
+!s100 WN[kfk_>E?SEiXQdbVb4c2
+IDeXZh?`[RlGmm<ka1b0oi2
+S1
+R2
+w1796020724
+8../src/barrel_right_shifter.sv
+F../src/barrel_right_shifter.sv
+!i122 3
+Z6 L0 1 55
+Z7 VDg1SIo80bB@j0V0VzS_@n1
+Z8 OL;L;2025.2;82
+r1
+!s85 0
+31
+Z9 !s108 1796074168.000000
+Z10 !s107 ../src/two_to_one_mux.sv|../src/twoSIGN.sv|../src/shift_reg.sv|../src/muxSevenSeg.sv|../src/mux3_to_1.sv|../src/modular_exponent_subtractor.sv|../src/mantissa_shifter_mux.sv|../src/mantissa_normalizer.sv|../src/keypad_input.sv|../src/keypad_fsm.sv|../src/keypad_decoder.sv|../src/keypad_base.sv|../src/halfADDER.sv|../src/fullAdder.sv|../src/floating_point_adder_calc.sv|../src/floating_point_adder.sv|../src/exponent_inc_mux.sv|../src/exponentIncrementor.sv|../src/controller_FSM.sv|../src/controller.sv|../src/clock_div.sv|../src/clockLadder32.sv|../src/barrel_shifter_mux.sv|../src/barrel_right_shifter.sv|../src/RCA.sv|../src/PIPO.sv|../src/KeypadCrawler.sv|../src/KeyPadInterface.sv|../src/HEX2Seven.sv|../src/Four2One_MUX.sv|../src/CarrySelectAdder.sv|
+Z11 !s90 -reportprogress|300|-sv|../src/CarrySelectAdder.sv|../src/Four2One_MUX.sv|../src/HEX2Seven.sv|../src/KeyPadInterface.sv|../src/KeypadCrawler.sv|../src/PIPO.sv|../src/RCA.sv|../src/barrel_right_shifter.sv|../src/barrel_shifter_mux.sv|../src/clockLadder32.sv|../src/clock_div.sv|../src/controller.sv|../src/controller_FSM.sv|../src/exponentIncrementor.sv|../src/exponent_inc_mux.sv|../src/floating_point_adder.sv|../src/floating_point_adder_calc.sv|../src/fullAdder.sv|../src/halfADDER.sv|../src/keypad_base.sv|../src/keypad_decoder.sv|../src/keypad_fsm.sv|../src/keypad_input.sv|../src/mantissa_normalizer.sv|../src/mantissa_shifter_mux.sv|../src/modular_exponent_subtractor.sv|../src/mux3_to_1.sv|../src/muxSevenSeg.sv|../src/shift_reg.sv|../src/twoSIGN.sv|../src/two_to_one_mux.sv|
+!i113 0
+Z12 o-sv -L mtiAvm -L mtiRnm -L mtiOvm -L mtiUvm -L mtiUPF -L infact
+Z13 tCvgOpt 0 defaultOptions 1085333592
+vbarrel_shifter_mux
+R3
+R4
+R5
+!i10b 1
+!s100 HPi^O]YAZFX6MMY<eY8873
+I^6cBlY_]a4ige1IWVO<@c1
+S1
+R2
+w1795990471
+8../src/barrel_shifter_mux.sv
+F../src/barrel_shifter_mux.sv
+!i122 3
+Z14 L0 1 12
+R7
+R8
+r1
+!s85 0
+31
+R9
+R10
+R11
+!i113 0
+R12
+R13
+vCarrySelectAdder
+R3
+R4
+R5
+!i10b 1
+!s100 :9W7b<B1jM2OlKNIPZTV33
+IW9?V41J^gdkFNj^WRFI4O2
+S1
+R2
+w1793042453
+8../src/CarrySelectAdder.sv
+F../src/CarrySelectAdder.sv
+!i122 3
+R6
+R7
+R8
+r1
+!s85 0
+31
+R9
+R10
+R11
+!i113 0
+R12
+R13
+n@carry@select@adder
+vclock_div
+R3
+R4
+R5
+!i10b 1
+!s100 3m1HjTaHVS09Z2aec];kD3
+IBRFH?_oMB@`@[P78KNadz3
+S1
+R2
+w1775581442
+8../src/clock_div.sv
+F../src/clock_div.sv
+!i122 3
+L0 1 26
+R7
+R8
+r1
+!s85 0
+31
+R9
+R10
+R11
+!i113 0
+R12
+R13
+vclockLadder32
+R3
+R4
+R5
+!i10b 1
+!s100 I]oa]DXmfYl?BLaZ=cogA2
+Idm2giZJCFc>QScN::KYn53
+S1
+R2
+w1790624608
+8../src/clockLadder32.sv
+F../src/clockLadder32.sv
+!i122 3
+L0 1 16
+R7
+R8
+r1
+!s85 0
+31
+R9
+R10
+R11
+!i113 0
+R12
+R13
+nclock@ladder32
+vcontroller
+R3
+R4
+R5
+!i10b 1
+!s100 D9V3KGzHaNZUV;JdKIjQ^1
+IOzSHVP3Jb<M_BX>2mmY_R3
+S1
+R2
+w1790652456
+8../src/controller.sv
+F../src/controller.sv
+!i122 3
+Z15 L0 1 33
+R7
+R8
+r1
+!s85 0
+31
+R9
+R10
+R11
+!i113 0
+R12
+R13
+vcontroller_FSM
+R3
+R4
+R5
+!i10b 1
+!s100 4JJO:I;L3_RhzRcLSY4i62
+I9l?@N20<=Qkfk<S:SdCRa2
+S1
+R2
+w1790536103
+8../src/controller_FSM.sv
+F../src/controller_FSM.sv
+!i122 3
+Z16 L0 1 31
+R7
+R8
+r1
+!s85 0
+31
+R9
+R10
+R11
+!i113 0
+R12
+R13
+ncontroller_@f@s@m
+vexponent_inc_mux
+R3
+R4
+R5
+!i10b 1
+!s100 hM0EFnA]3QHI<?j;P`jfU1
+I2nAR>Wa=b^zC?hhcK[m`O1
+S1
+R2
+w1796003980
+8../src/exponent_inc_mux.sv
+F../src/exponent_inc_mux.sv
+!i122 3
+R14
+R7
+R8
+r1
+!s85 0
+31
+R9
+R10
+R11
+!i113 0
+R12
+R13
+vexponentIncrementor
+R3
+R4
+R5
+!i10b 1
+!s100 GEE4e7V5Y?KGoHd97W:AL3
+Ik@LFOWfoO9TOA?1Rf9k2_1
+S1
+R2
+w1796019130
+8../src/exponentIncrementor.sv
+F../src/exponentIncrementor.sv
+!i122 3
+L0 1 39
+R7
+R8
+r1
+!s85 0
+31
+R9
+R10
+R11
+!i113 0
+R12
+R13
+nexponent@incrementor
+vfloating_point_adder
+Z17 2floating_point_adder_tb.sv|../src/floating_point_adder.sv
+R4
+Z18 !s110 1796078315
+!i10b 1
+!s100 :^n[WK>I?WjWNl`e^2Q5:1
+IH9f]7^^J;MV5BZC[eJJ=b3
+S1
+R2
+w1796066151
+8../src/floating_point_adder.sv
+F../src/floating_point_adder.sv
+!i122 5
+L0 1 80
+R7
+R8
+r1
+!s85 0
+31
+Z19 !s108 1796078315.000000
+!s107 ../src/floating_point_adder.sv|floating_point_adder_tb.sv|
+Z20 !s90 -reportprogress|300|floating_point_adder_tb.sv|../src/floating_point_adder.sv|
+!i113 0
+Z21 o-L mtiAvm -L mtiRnm -L mtiOvm -L mtiUvm -L mtiUPF -L infact
+R13
+vfloating_point_adder_calc
+R3
+R4
+R5
+!i10b 1
+!s100 K2W]V2MG?hIOe_6T`jU<O2
+I5?Pb@kXKoP_BhHoLWWd@k0
+S1
+R2
+w1796067344
+8../src/floating_point_adder_calc.sv
+F../src/floating_point_adder_calc.sv
+!i122 3
+L0 1 59
+R7
+R8
+r1
+!s85 0
+31
+R9
+R10
+R11
+!i113 0
+R12
+R13
+vfloating_point_adder_tb
+R17
+R4
+R18
+!i10b 1
+!s100 ]U<4R7I1>Pgh^:@omOVfW1
+InfdWGKECd`:13ILTV:0J60
+S1
+R2
+w1796074464
+8floating_point_adder_tb.sv
+Ffloating_point_adder_tb.sv
+!i122 5
+L0 1 113
+R7
+R8
+r1
+!s85 0
+31
+R19
+Z22 !s107 ../src/floating_point_adder.sv|floating_point_adder_tb.sv|
+R20
+!i113 0
+R21
+R13
+vFour2One_MUX
+R3
+R4
+R5
+!i10b 1
+!s100 `2T[<_WUi6`<iJb:Y;4W`1
+IH`[9RY;eMk[ZKI?gMaU:W2
+S1
+R2
+w1790538642
+8../src/Four2One_MUX.sv
+F../src/Four2One_MUX.sv
+!i122 3
+L0 1 19
+R7
+R8
+r1
+!s85 0
+31
+R9
+R10
+R11
+!i113 0
+R12
+R13
+n@four2@one_@m@u@x
+vfullAdder
+R3
+R4
+R5
+!i10b 1
+!s100 XiHk?Uk`[JJGY=g[`RB5a1
+IaN^GlK>liD[?E[2<UB4<23
+S1
+R2
+w1772503442
+8../src/fullAdder.sv
+F../src/fullAdder.sv
+!i122 3
+L0 2 7
+R7
+R8
+r1
+!s85 0
+31
+R9
+R10
+R11
+!i113 0
+R12
+R13
+nfull@adder
+vhalfADDER
+R3
+R4
+R5
+!i10b 1
+!s100 T5?ci[Ch3fYnaBi9CFWho0
+IJ6Knh:DTlhM8TM];9WCzX2
+S1
+R2
+w1775021568
+8../src/halfADDER.sv
+F../src/halfADDER.sv
+!i122 3
+L0 1 6
+R7
+R8
+r1
+!s85 0
+31
+R9
+R10
+R11
+!i113 0
+R12
+R13
+nhalf@a@d@d@e@r
+vHEX2Seven
+R3
+R4
+R5
+!i10b 1
+!s100 z46^Zdd8DE^4a2QYdzZc;3
+INg18=YT5^;:fgGbbBH64[0
+S1
+R2
+w1790537570
+8../src/HEX2Seven.sv
+F../src/HEX2Seven.sv
+!i122 3
+Z23 L0 1 28
+R7
+R8
+r1
+!s85 0
+31
+R9
+R10
+R11
+!i113 0
+R12
+R13
+n@h@e@x2@seven
+vkeypad_base
+R3
+R4
+R5
+!i10b 1
+!s100 3oL:;0aUWC5?d9Y3]J^>A0
+I^?3X_iI:G9I_]KljNFKHd2
+S1
+R2
+w1775581876
+8../src/keypad_base.sv
+F../src/keypad_base.sv
+!i122 3
+R16
+R7
+R8
+r1
+!s85 0
+31
+R9
+R10
+R11
+!i113 0
+R12
+R13
+vkeypad_decoder
+R3
+R4
+R5
+!i10b 1
+!s100 b2HQ3OXYg:^SoAO2POO0j2
+I6WmE=A_f^EJCMN^6<[`W91
+S1
+R2
+w1775580730
+8../src/keypad_decoder.sv
+F../src/keypad_decoder.sv
+!i122 3
+L0 1 67
+R7
+R8
+r1
+!s85 0
+31
+R9
+R10
+R11
+!i113 0
+R12
+R13
+vkeypad_fsm
+R3
+R4
+R5
+!i10b 1
+!s100 MF?<@5?o=<BO6;g4PX@Q60
+INH[d2gzec;z9F0lUadb7D3
+S1
+R2
+w1775581130
+8../src/keypad_fsm.sv
+F../src/keypad_fsm.sv
+!i122 3
+L0 1 29
+R7
+R8
+r1
+!s85 0
+31
+R9
+R10
+R11
+!i113 0
+R12
+R13
+vkeypad_input
+R3
+R4
+R5
+!i10b 1
+!s100 IBJ]DQ;1ml3U<Rk0_38E42
+I4IJ703YEe^cBXD^fPFCZ>2
+S1
+R2
+w1775585270
+8../src/keypad_input.sv
+F../src/keypad_input.sv
+!i122 3
+Z24 L0 1 25
+R7
+R8
+r1
+!s85 0
+31
+R9
+R10
+R11
+!i113 0
+R12
+R13
+vKeypadCrawler
+R3
+R4
+R5
+!i10b 1
+!s100 ]lP^ajD1^9[H8PHREQn8:0
+ISNW:HDC0dCnVnX0QP`lOS3
+S1
+R2
+w1792376516
+8../src/KeypadCrawler.sv
+F../src/KeypadCrawler.sv
+!i122 3
+L0 1 37
+R7
+R8
+r1
+!s85 0
+31
+R9
+R10
+R11
+!i113 0
+R12
+R13
+n@keypad@crawler
+vKeyPadInterface
+R3
+R4
+R5
+!i10b 1
+!s100 T@5^F<foAI3]l4TKe`=TX1
+I66B`9Q^:zn=TO4O;ocGLo2
+S1
+R2
+w1792284052
+8../src/KeyPadInterface.sv
+F../src/KeyPadInterface.sv
+!i122 3
+L0 1 41
+R7
+R8
+r1
+!s85 0
+31
+R9
+R10
+R11
+!i113 0
+R12
+R13
+n@key@pad@interface
+vmantissa_normalizer
+R3
+R4
+R5
+!i10b 1
+!s100 ?3hg]N:DJ5U2MCkPRl=f41
+I3c?R]@7RIcbkPC7JA__nW0
+S1
+R2
+w1796019897
+8../src/mantissa_normalizer.sv
+F../src/mantissa_normalizer.sv
+!i122 3
+L0 1 17
+R7
+R8
+r1
+!s85 0
+31
+R9
+R10
+R11
+!i113 0
+R12
+R13
+vmantissa_shifter_mux
+R3
+R4
+R5
+!i10b 1
+!s100 ?]W5:X7:JNj>0[FRa7g4K1
+I2?m5mk>MLbaEFZIMgQ[J60
+S1
+R2
+w1796001420
+8../src/mantissa_shifter_mux.sv
+F../src/mantissa_shifter_mux.sv
+!i122 3
+R14
+R7
+R8
+r1
+!s85 0
+31
+R9
+R10
+R11
+!i113 0
+R12
+R13
+vmodular_exponent_subtractor
+R3
+R4
+R5
+!i10b 1
+!s100 cbmD`D2_6TcFIg>de[i@;0
+IFbY_9a[Wbc@NO8M82ZzeF2
+S1
+R2
+w1796065173
+8../src/modular_exponent_subtractor.sv
+F../src/modular_exponent_subtractor.sv
+!i122 3
+R15
+R7
+R8
+r1
+!s85 0
+31
+R9
+R10
+R11
+!i113 0
+R12
+R13
+vmux3_to_1
+R3
+R4
+R5
+!i10b 1
+!s100 5dLL^5I0B]TEOQ3A[6W[K1
+I0A7eRdhaoTE4eDkj1b;B12
+S1
+R2
+w1796067250
+8../src/mux3_to_1.sv
+F../src/mux3_to_1.sv
+!i122 3
+L0 1 23
+R7
+R8
+r1
+!s85 0
+31
+R9
+R10
+R11
+!i113 0
+R12
+R13
+vmuxSevenSeg
+R3
+R4
+R5
+!i10b 1
+!s100 ZS7X5^=^f]?[49C^UK[5^0
+IB[]A?0=EDFI`InAl?:OEh0
+S1
+R2
+w1790625043
+8../src/muxSevenSeg.sv
+F../src/muxSevenSeg.sv
+!i122 3
+L0 1 73
+R7
+R8
+r1
+!s85 0
+31
+R9
+R10
+R11
+!i113 0
+R12
+R13
+nmux@seven@seg
+vPIPO
+R3
+R4
+R5
+!i10b 1
+!s100 <6ERm<[EhcfcEa@nk?5XI3
+IL<bAU]3m9kbzJL?I:Ez913
+S1
+R2
+w1790536151
+8../src/PIPO.sv
+F../src/PIPO.sv
+!i122 3
+L0 1 20
+R7
+R8
+r1
+!s85 0
+31
+R9
+R10
+R11
+!i113 0
+R12
+R13
+n@p@i@p@o
+vRCA
+R3
+R4
+R5
+!i10b 1
+!s100 >N[Zd9>n?1V]>0J76OWj>1
+Iog?<9nJDDc28^[11IQ^Th1
+S1
+R2
+w1795983832
+8../src/RCA.sv
+F../src/RCA.sv
+!i122 3
+R23
+R7
+R8
+r1
+!s85 0
+31
+R9
+R10
+R11
+!i113 0
+R12
+R13
+n@r@c@a
+vshift_reg
+R3
+R4
+R5
+!i10b 1
+!s100 Fn;6R9h1gL9JJGDdOJ^T52
+IgeVW9]e`lh:h6eU]?AmH?1
+S1
+R2
+w1775580108
+8../src/shift_reg.sv
+F../src/shift_reg.sv
+!i122 3
+R24
+R7
+R8
+r1
+!s85 0
+31
+R9
+R10
+R11
+!i113 0
+R12
+R13
+vtwo_to_one_mux
+R3
+R4
+R5
+!i10b 1
+!s100 4J9;[1noN=2E8cYQ_Don?0
+Ih^9k^@HiT_RhD>1nWhoeP0
+S1
+R2
+w1795986164
+8../src/two_to_one_mux.sv
+F../src/two_to_one_mux.sv
+!i122 3
+R14
+R7
+R8
+r1
+!s85 0
+31
+R9
+R10
+R11
+!i113 0
+R12
+R13
+vtwoSIGN
+R3
+R4
+R5
+!i10b 1
+!s100 @:;m6H:nCC1BC]FHjVK2o2
+ICWKgzH7GeZCEB?YQ6M_Do2
+S1
+R2
+w1775605106
+8../src/twoSIGN.sv
+F../src/twoSIGN.sv
+!i122 3
+L0 1 22
+R7
+R8
+r1
+!s85 0
+31
+R9
+R10
+R11
+!i113 0
+R12
+R13
+ntwo@s@i@g@n
